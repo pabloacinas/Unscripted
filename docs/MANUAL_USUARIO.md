@@ -1,3 +1,11 @@
+# Unscripted · Iteración 003
+
+Abre **Abrir.cmd** y elige **Nuevo experimento** o **Mis experimentos**. [Guía de la interfaz actual y comprobaciones](UX_003.md).
+
+---
+
+El contenido siguiente documenta la versión anterior.
+
 # Unscripted — Manual de Usuario (Iteración 002)
 
 Bienvenido a **Unscripted**, un laboratorio interactivo de supervivencia e inteligencia artificial que se ejecuta íntegramente en tu ordenador (sin conexión a internet, sin pagos ni servicios externos).

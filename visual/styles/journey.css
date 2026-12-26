@@ -1,0 +1,69 @@
+.journey,#screen-history,#screen-new{max-width:1180px;padding-top:clamp(16px,4vh,46px)}
+.journey h1:focus{outline:none}
+.journey h1,.shelf h2,.journey p{overflow-wrap:anywhere}
+.actions,.controlRow,.matchInfo,.transport{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+.controlRow,.matchInfo{justify-content:space-between;margin:16px 0}
+.recap{background:linear-gradient(112deg,#25352e,#161e1c 75%);border:1px solid #394d40;border-radius:9px;padding:clamp(16px,2.4vw,32px)}
+.eyebrow,.caption{color:var(--accent-strong);font:600 .88rem var(--font-mono)}
+.eyebrow{text-transform:uppercase;letter-spacing:.13em}
+.recap h2{font:600 clamp(24px,3vw,40px)/1.2 var(--font-display);margin:8px 0}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);margin-top:22px;border-top:1px solid #415048;padding-top:16px;gap:14px}
+.stat>span,.shelf small,.shelf p,.controlRow>p,.survivor p{color:#b4c3b9}
+.stat>strong{display:block;font:600 clamp(20px,2vw,29px)/1.4 var(--font-sans)}
+.stat p{font-size:.87rem}
+.recap progress{width:100%;height:18px;accent-color:var(--accent);margin-top:12px}
+.analysisGrid{display:grid;grid-template-columns:minmax(0,1.9fr) minmax(270px,1fr);gap:18px;margin-top:18px}
+.stack>p{margin-top:9px;font-size:.9rem}
+.journey .chart-card,.journey .chart-wrap{min-width:0}
+.journey .chart-explain,.journey .chart-legend{font-size:.9rem}
+.insights{padding:1.4rem}
+.insights h3{color:var(--accent-strong);margin-bottom:5px}
+.insights h3:not(:first-child){border-top:1px solid var(--border);padding-top:14px;margin-top:14px}
+.journey .muted{color:#b5c3ba}
+.shelf{display:grid;gap:10px}
+.shelfRow{display:grid;grid-template-columns:2fr 1.15fr 1fr auto;align-items:center;gap:16px}
+.shelf h2{font-size:1.1rem}
+.shelfRow strong{color:var(--accent-strong)}
+.journey.theater{max-width:1600px;padding:12px clamp(12px,2vw,32px)}
+.theater .topbar{margin-bottom:10px;padding-bottom:10px}
+.theater select{width:auto;max-width:100%}
+.matchInfo{margin:10px 0;color:#bdcabe}
+.matchInfo strong{color:var(--accent-strong)}
+.arena{display:grid;grid-template-columns:minmax(0,1fr) 302px;gap:14px}
+.arena.pair{grid-template-columns:repeat(2,minmax(0,1fr))}
+.fieldView{position:relative;background:#090d0c;border:1px solid var(--border);border-radius:8px;overflow:hidden;height:max(440px,calc(100dvh - 245px))}
+.fieldView canvas{display:block;width:100%;height:100%;image-rendering:pixelated}
+.pair .fieldView{height:max(300px,calc(100dvh - 385px))}
+.caption{position:absolute;left:8px;top:8px;background:#0b100eed;padding:7px 10px;border-radius:4px;pointer-events:none}
+.squad{min-width:0;max-height:max(440px,calc(100dvh - 245px));overflow:auto}
+.survivor{display:grid;grid-template-columns:44px 1fr;gap:7px 12px;border-bottom:1px solid var(--border);align-items:center;padding:clamp(7px,1.6vh,18px) 10px}
+.survivor img{width:44px}
+.survivor strong{font-size:1.1rem}
+.vitals{grid-column:1/-1;display:flex;justify-content:space-between;color:var(--text-muted);font-size:.9rem}
+.vitals b{color:var(--text)}
+.transport{margin:10px 0;padding:10px;background:var(--surface);border:1px solid var(--border);border-radius:6px}
+.transport input{min-width:80px;flex:1}
+.transport button:first-child{min-width:115px}
+.comparison{display:grid;grid-template-columns:1fr 1fr;gap:22px;align-items:center}
+.comparison td{padding:2px 10px;border-bottom:1px solid var(--border)}
+.comparison tr:first-child{color:var(--accent-strong);font-weight:bold}
+#screen-new .preset-grid{grid-template-columns:repeat(4,minmax(0,1fr))}
+#screen-new .form-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+#screen-new label small{font-size:.87rem}
+@media(max-width:950px){
+ .analysisGrid,.shelfRow,.arena:not(.pair){grid-template-columns:1fr}
+ .roster,.stats,#screen-new .preset-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr))}
+ .squad{max-height:none}
+ .fieldView{height:55vh}
+ .pair .fieldView{height:38vw;min-height:180px}
+ .caption{font-size:.75rem;top:0;left:0;padding:3px}
+}
+@media(max-width:620px){
+ .roster,.comparison,#screen-new .form-grid{grid-template-columns:1fr}
+ .arena.pair{gap:4px}
+ .pair .fieldView{padding-top:34px}
+ .transport input{order:5;flex-basis:100%}
+ .fieldView{height:72vw}
+ .preset-meta{font-size:.7rem}
+ .charts-grid{grid-template-columns:minmax(0,1fr)}
+}

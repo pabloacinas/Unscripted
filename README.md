@@ -1,3 +1,11 @@
+# Unscripted · Iteración 003
+
+Abre **Abrir.cmd** y elige **Nuevo experimento** o **Mis experimentos**. [Guía de la interfaz actual y comprobaciones](docs/UX_003.md).
+
+---
+
+El contenido siguiente documenta la versión anterior.
+
 # Unscripted — Iteración 002 | Laboratorio interactivo de supervivencia e IA
 
 Unscripted es un laboratorio local de inteligencia artificial con estética y experiencia de videojuego de supervivencia 2D en pixel art. Cuatro protagonistas —**Alpha**, **Beta**, **Gamma** y **Delta**— arrancan con capacidades físicas idénticas, sin reglas programadas ni roles fijos, y entrenan sus propias redes neuronales por evolución directamente en tu CPU.

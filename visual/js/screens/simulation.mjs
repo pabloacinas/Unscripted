@@ -320,7 +320,7 @@ export function createSimulationScreen(root, app) {
       el(
         "div",
         { class: "sim-topbar-group" },
-        el("button", { type: "button", class: "btn btn-sm btn-ghost", onClick: () => app.navigate("menu") }, "← Menú"),
+        el("button", { type: "button", class: "btn btn-sm btn-ghost", onClick: () => app.journey(experimentId) }, "← Resultados"),
         el("span", { id: "sim-exp-name", class: "sim-exp-name" }, experiment?.name || "Experimento")
       ),
       el(
@@ -550,7 +550,7 @@ export function createSimulationScreen(root, app) {
     try {
       const detail = await api.getExperiment(experimentId);
       experiment = detail.experiment || detail;
-      readOnly = Boolean(experiment.readOnly || experiment.isPilot001);
+      readOnly = Boolean(experiment.readOnly || experiment.isPilot001 || experiment.frozen);
       trainingStatus = {
         state: readOnly ? "readonly" : experiment.status || "idle",
         generation: experiment.generationsCompleted ?? 0,
@@ -564,7 +564,7 @@ export function createSimulationScreen(root, app) {
       if (nameNode) nameNode.textContent = experiment.name || experimentId;
 
       // If opening a specific historical episode or Pilot 001
-      const episodeToOpen = params.episodeId || (readOnly ? detail.episodes?.[0]?.episodeId : null);
+      const episodeToOpen = params.episodeId || (experiment.isPilot001 ? detail.episodes?.[0]?.episodeId : null);
       if (episodeToOpen) {
         mode = "best_team";
         const rawEp = await api.getEpisode(experimentId, episodeToOpen);

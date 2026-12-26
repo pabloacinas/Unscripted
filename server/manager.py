@@ -90,6 +90,22 @@ class ExperimentManager:
     def list_experiments(self) -> list[dict[str, Any]]:
         return storage.list_experiments(self.runs_dir, active_states=self._active_states_map())
 
+    def _independent_results(self, exp_dir: Path) -> dict[str, Any] | None:
+        """Only published aggregates, matched to a frozen campaign candidate."""
+        if not (exp_dir / "freeze.json").is_file():
+            return None
+        index = storage.read_json(self.runs_dir / "validation_candidates_002.json", {}) or {}
+        for replica in index.get("replicas", []):
+            for arm, group in (("coop", "selected"), ("nocoop", "nocoop")):
+                if replica.get(f"{arm}_experiment_id") != exp_dir.name:
+                    continue
+                published = storage.read_json(self.base_dir / "validation/results_002.json", {}) or {}
+                row = published.get("summaries", {}).get(replica["replica_id"], {}).get("all", {}).get(group)
+                if row:
+                    return {"generation": replica[f"{group}_generation"], "mean": row["mean_waves"],
+                            "wins": row["wins"], "valid": row["valid"]}
+        return None
+
     def get_experiment_detail(self, exp_id: str) -> dict[str, Any]:
         storage.validate_exp_id(exp_id)
         if exp_id == "piloto-001":
@@ -98,8 +114,12 @@ class ExperimentManager:
         if not (exp_dir / "manifest.json").is_file():
             raise FileNotFoundError(f"Experimento no encontrado: {exp_id}")
         summary = storage.normalize_manifest_summary(exp_dir, runtime_status=self._active_states_map().get(exp_id))
+        with self._lock:
+            session = self._session if self._session and self._session.exp_id == exp_id else None
         return {
+            "training": self._build_status_payload(session) if session else None,
             "experiment": summary,
+            "independent": self._independent_results(exp_dir),
             "generationsAvailable": storage.list_champion_generations(exp_dir),
             "milestones": storage.read_jsonl(exp_dir / "events_highlights.jsonl"),
             "episodes": storage.list_experiment_episodes(exp_dir),

@@ -170,6 +170,8 @@ def normalize_manifest_summary(exp_dir: Path, runtime_status: str | None = None)
         "worldRevision": manifest.get("world_revision", manifest.get("worldRevision", "v2")),
         "generationsCompleted": gens_completed,
         "generationsPlanned": gens_planned,
+        "frozen": (exp_dir / "freeze.json").is_file(),
+        "bestHistoricalGen": manifest.get("bestHistoricalGen"),
         "bestWaves": manifest.get("bestWaves", manifest.get("best_waves", 0)),
         "winRate": manifest.get("winRate", manifest.get("win_rate", 0.0)),
         "config": config,
@@ -360,7 +362,8 @@ def generate_report_markdown(exp_dir: Path) -> dict[str, Any]:
 
     markdown = "\n".join(lines)
     try:
-        write_text_atomic(exp_dir / "report.md", markdown)
+        if not (exp_dir / "freeze.json").exists():
+            write_text_atomic(exp_dir / "report.md", markdown)
     except OSError:
         pass
     return {

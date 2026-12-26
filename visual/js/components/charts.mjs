@@ -99,7 +99,7 @@ export function createLineChartCard({
     }
 
     const padL = 48;
-    const padR = 14;
+    const padR = 22;
     const padT = 14;
     const padB = 26;
     const plotW = Math.max(40, w - padL - padR);
@@ -131,6 +131,7 @@ export function createLineChartCard({
     ctx.textAlign = "center";
     const xStep = Math.max(1, Math.ceil(n / 6));
     for (let i = 0; i < n; i += xStep) {
+      if (i > 0 && i < n - 1 && xAt(n - 1) - xAt(i) < 38) continue;
       ctx.fillText(String(xLabels[i]), xAt(i), h - 8);
     }
     if (n > 1 && (n - 1) % xStep !== 0) {
@@ -220,7 +221,7 @@ export function createLineChartCard({
     const rect = canvas.getBoundingClientRect();
     const mx = ev.clientX - rect.left;
     const padL = 48;
-    const padR = 14;
+    const padR = 22;
     const plotW = Math.max(40, rect.width - padL - padR);
     const frac = Math.max(0, Math.min(1, (mx - padL) / plotW));
     const idx = xLabels.length <= 1 ? 0 : Math.round(frac * (xLabels.length - 1));

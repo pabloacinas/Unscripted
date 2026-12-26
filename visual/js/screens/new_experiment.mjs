@@ -90,7 +90,9 @@ export function createNewExperimentScreen(root, app) {
   }
 
   function collectConfig() {
-    const cfg = { ...formState };
+    // The catalog also returns camelCase aliases, which take precedence on the server.
+    const cfg = Object.fromEntries(Object.entries(formState).filter(([key]) => !/[A-Z]/.test(key)));
+    cfg.preset_id = selectedPreset;
     delete cfg.name;
     if (cfg.seed === "" || cfg.seed === null || cfg.seed === undefined) {
       delete cfg.seed;
@@ -117,7 +119,7 @@ export function createNewExperimentScreen(root, app) {
         } else {
           boxTime.textContent = formatDuration(res.estimatedSeconds);
         }
-        boxNote.textContent = res.note || (res.confident ? "Calculado con el rendimiento medido en esta CPU." : "Estimación orientativa.");
+        boxNote.textContent = "Puedes pausar y guardar el entrenamiento. Al terminar verás los resultados.";
       } catch {
         const p = meta.presets.find((x) => x.id === selectedPreset);
         boxTime.textContent = p?.estimatedSeconds ? `~${formatDuration(p.estimatedSeconds)}` : "Sin estimación";
@@ -128,6 +130,11 @@ export function createNewExperimentScreen(root, app) {
 
   async function handleStart(ev) {
     ev.preventDefault();
+    if (starting) return;
+    if ((await api.health().catch(() => null))?.activeExperimentId) {
+      toast("Ya hay un entrenamiento en curso. Puedes pausarlo desde Mis experimentos.", {error:true});
+      return;
+    }
     if (starting) return;
     starting = true;
     const btn = root.querySelector("#btn-start-exp");
@@ -143,8 +150,8 @@ export function createNewExperimentScreen(root, app) {
         autoStart: true,
       });
       const exp = res.experiment || res;
-      toast(`Experimento «${exp.name}» iniciado.`);
-      app.openSimulation(exp.id);
+      if (app.currentScreen !== "new") return;
+      app.journey(exp.id, "training");
     } catch (err) {
       toast(`No se pudo iniciar el experimento: ${err.message}`, { error: true });
       starting = false;
@@ -157,9 +164,19 @@ export function createNewExperimentScreen(root, app) {
 
   function fieldUpdate(key, value) {
     formState[key] = value;
+    if (key === "population_size" && value >= 4) {
+      // Keep inherited advanced counts valid when shrinking the population.
+      for (const [k, max] of [["elite_count", value-1], ["immigrants", value-Math.min(value-1,formState.elite_count)]]) {
+        if (formState[k] > max) {
+          formState[k] = max;
+          const input = root.querySelector("[data-setting="+k+"]");
+          if (input) input.value = max;
+        }
+      }
+    }
     if (selectedPreset !== "custom") {
       selectedPreset = "custom";
-      root.querySelectorAll(".preset-card").forEach((c) => c.classList.toggle("selected", c.dataset.preset === "custom"));
+      root.querySelectorAll(".preset-card").forEach((c) => { const active=c.dataset.preset==="custom"; c.classList.toggle("selected",active); c.setAttribute("aria-pressed",String(active)); });
     }
     requestEstimate();
   }
@@ -173,30 +190,30 @@ export function createNewExperimentScreen(root, app) {
         "div",
         { class: "topbar-left" },
         el("button", { type: "button", class: "btn btn-ghost", onClick: () => app.navigate("menu") }, "← Menú"),
-        el("div", {}, el("h1", {}, "Nuevo experimento"), el("p", {}, "Elige un perfil o ajusta las condiciones y pulsa un botón para empezar."))
+        el("div", {}, el("h1", {}, "Nuevo experimento"), el("p", {}, "En cada generación compiten varios equipos. Los mejores sirven de base para la siguiente."))
       )
     );
 
     const presetGrid = el(
       "div",
-      { class: "preset-grid", role: "radiogroup", "aria-label": "Perfiles predefinidos" },
+      { class: "preset-grid", role: "group", "aria-label": "Perfiles predefinidos" },
       (meta.presets || []).map((p) =>
         el(
           "button",
           {
             type: "button",
             class: `preset-card${selectedPreset === p.id ? " selected" : ""}`,
-            dataset: { preset: p.id },
+            dataset: { preset: p.id }, "aria-pressed":String(selectedPreset===p.id),
             onClick: () => applyPreset(p.id),
           },
-          el("h3", {}, p.label),
-          el("p", {}, p.description || ""),
+          el("h3", {}, ({fast:"Rápido", standard:"Estándar", extended:"Prolongado", custom:"Personalizado"})[p.id] || p.label),
+          
           el(
             "span",
             { class: "preset-meta" },
-            p.config
-              ? `${p.config.population_size ?? "?"} equipos · ${p.config.generations ?? "?"} gen${p.estimatedSeconds ? ` · ~${formatDuration(p.estimatedSeconds)}` : ""}`
-              : "Ajuste manual"
+            p.config && p.id !== "custom"
+              ? `${p.config.population_size ?? "?"} equipos · ${p.config.generations ?? "?"} generaciones`
+              : "Elige todos los valores"
           )
         )
       )
@@ -213,15 +230,15 @@ export function createNewExperimentScreen(root, app) {
     const genInput = el("input", {
       type: "number",
       min: 1,
-      max: 500,
+      required: true, max: 500,
       value: formState.generations ?? 40,
       onInput: (e) => fieldUpdate("generations", Number(e.target.value)),
     });
     const popInput = el("input", {
       type: "number",
-      min: 4,
+      required: true, min: 4,
       max: 128,
-      step: 2,
+      step: 1,
       value: formState.population_size ?? 32,
       onInput: (e) => fieldUpdate("population_size", Number(e.target.value)),
     });
@@ -253,19 +270,20 @@ export function createNewExperimentScreen(root, app) {
         el("option", { value: s.id, selected: (formState.scenario_id || "base") === s.id }, s.label)
       )
     );
+    const difficultyHelp = {easy:"Más comida y enemigos más débiles.",normal:"Disponibilidad de comida y fuerza de los enemigos habituales.",hard:"Menos comida y enemigos más fuertes."};
     const activeDiff = (meta.difficulties || []).find((d) => d.id === (formState.difficulty || "normal")) || meta.difficulties?.[0];
-    const diffHelp = el("small", {}, activeDiff?.description || "Fuerza de los depredadores y abundancia de recursos.");
+    const diffHelp = el("small", {}, difficultyHelp[activeDiff?.id] || "Fuerza de los depredadores y abundancia de recursos.");
     const diffSelect = el(
       "select",
       {
         onChange: (e) => {
           fieldUpdate("difficulty", e.target.value);
           const found = (meta.difficulties || []).find((d) => d.id === e.target.value);
-          if (found?.description) diffHelp.textContent = found.description;
+          if (found?.description) diffHelp.textContent = difficultyHelp[found.id] || found.description;
         },
       },
       (meta.difficulties || []).map((d) =>
-        el("option", { value: d.id, selected: (formState.difficulty || "normal") === d.id }, d.label)
+        el("option", { value: d.id, selected: (formState.difficulty || "normal") === d.id }, d.id==="normal"?"Normal":d.label)
       )
     );
     const seedInput = el("input", {
@@ -294,7 +312,7 @@ export function createNewExperimentScreen(root, app) {
       } else {
         ctrl = el("input", {
           type: "number",
-          min: f.min,
+          dataset:{setting:f.key}, min: f.min,
           max: f.max,
           step: f.step ?? "any",
           value: formState[f.key] ?? f.default,
@@ -316,23 +334,23 @@ export function createNewExperimentScreen(root, app) {
           el("label", { class: "field" }, el("span", {}, "Nombre del experimento"), nameInput, el("small", {}, "Sirve para identificarlo en tu historial e informes.")),
           el("label", { class: "field" }, el("span", {}, "Generaciones"), genInput, el("small", {}, "Cuántas rondas de evolución completará el equipo.")),
           el("label", { class: "field" }, el("span", {}, "Tamaño de la población"), popInput, el("small", {}, "Cuántos equipos distintos compiten en cada generación.")),
-          el("label", { class: "field" }, el("span", {}, "Número de oleadas"), wavesInput, el("small", {}, "Meta de oleadas que deben superar con los cuatro vivos.")),
           el("label", { class: "field" }, el("span", {}, "Cooperación"), coopSelect, el("small", {}, "Controla si pueden entregarse raciones de comida.")),
           el("label", { class: "field" }, el("span", {}, "Escenario"), scenSelect, scenHelp),
           el("label", { class: "field" }, el("span", {}, "Dificultad"), diffSelect, diffHelp),
-          el("label", { class: "field" }, el("span", {}, "Semilla aleatoria (opcional)"), seedInput, el("small", {}, "Déjalo vacío para generar una nueva semilla reproducible."))
         ),
         el(
           "details",
           { class: "advanced-box" },
-          el("summary", {}, "Configuración avanzada (hiperparámetros y CPU)"),
-          el("div", { class: "advanced-inner" }, el("div", { class: "form-grid" }, advFields))
+          el("summary", {}, "Opciones avanzadas"),
+          el("div", { class: "advanced-inner" }, el("div", { class: "form-grid" },
+          el("label", { class: "field" }, el("span", {}, "Número de oleadas"), wavesInput, el("small", {}, "Meta de oleadas que deben superar con los cuatro vivos.")),
+          el("label", {class:"field"}, "Semilla (opcional)", seedInput), advFields))
         )
       ),
       el(
         "aside",
         { class: "panel estimate-card" },
-        el("h2", {}, "Resumen y duración"),
+        el("h2", {}, "Antes de empezar"),
         el("div", {}, el("span", { class: "muted" }, "Tiempo estimado en este equipo"), el("div", { id: "est-time", class: "estimate-time" }, "Calculando…")),
         el("p", { id: "est-note", class: "muted", style: { fontSize: "0.82rem" } }, "Se guarda progreso automáticamente para poder pausar y continuar más tarde."),
         el("button", { id: "btn-start-exp", type: "submit", class: "btn btn-primary", style: { width: "100%", minHeight: "44px" } }, "Iniciar experimento"),
@@ -340,11 +358,16 @@ export function createNewExperimentScreen(root, app) {
       )
     );
 
+    form.addEventListener("invalid", ev => {
+      const details=ev.target.closest("details");
+      if(details) details.open=true;
+    },true);
     root.append(header, presetGrid, form);
   }
 
   async function mount() {
     starting = false;
+    selectedPreset = "fast";
     try {
       const remote = await api.presets();
       if (remote?.presets?.length) meta = { ...FALLBACK_PRESETS, ...remote };

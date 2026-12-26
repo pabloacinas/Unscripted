@@ -79,7 +79,7 @@ export function createReportsScreen(root, app) {
       el(
         "div",
         { class: "topbar-left" },
-        el("button", { type: "button", class: "btn btn-ghost", onClick: () => app.navigate("menu") }, "← Menú"),
+        el("button", { type: "button", class: "btn btn-ghost", onClick: () => app.journey(currentExpId) }, "← Resultados"),
         el("div", {}, el("h1", {}, "Informes"), el("p", { id: "report-meta" }, "Resúmenes científicos generados directamente desde los datos reales"))
       ),
       el(

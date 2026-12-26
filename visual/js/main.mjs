@@ -7,7 +7,10 @@ import { createHistoryScreen } from "./screens/history.mjs";
 import { createReportsScreen } from "./screens/reports.mjs";
 import { createSettingsScreen } from "./screens/settings.mjs";
 
+import { createJourney } from "./screens/journey.mjs";
+
 const SCREEN_IDS = {
+  journey: "screen-journey",
   menu: "screen-menu",
   new: "screen-new",
   sim: "screen-sim",
@@ -42,8 +45,15 @@ function bootstrap() {
         const node = document.getElementById(domId);
         if (node) node.hidden = key !== name;
       }
+      document.title = "Unscripted · Supervivencia emergente";
       this.currentScreen = name;
+      window.scrollTo(0, 0);
       this.controllers[name]?.mount?.(params);
+    },
+
+    journey(id, view = "results", opts = {}) {
+      this.activeExperimentId = id;
+      this.navigate("journey", { id, view, ...opts });
     },
 
     openSimulation(experimentId, opts = {}) {
@@ -65,6 +75,7 @@ function bootstrap() {
   applyGlobalSettings(app.settings);
 
   app.controllers = {
+    journey: createJourney(document.getElementById(SCREEN_IDS.journey), app),
     menu: createMenuScreen(document.getElementById(SCREEN_IDS.menu), app),
     new: createNewExperimentScreen(document.getElementById(SCREEN_IDS.new), app),
     sim: createSimulationScreen(document.getElementById(SCREEN_IDS.sim), app),

@@ -755,14 +755,14 @@ export function createLabScreen(root, app) {
       el(
         "div",
         { class: "topbar-left" },
-        el("button", { type: "button", class: "btn btn-ghost", onClick: () => app.navigate("menu") }, "← Menú"),
+        el("button", { type: "button", class: "btn btn-ghost", onClick: () => app.journey(currentExpId) }, "← Resultados"),
         el("div", {}, el("h1", {}, "Laboratorio científico"), el("p", {}, "Métricas reales, inspección de redes neuronales y comparación sincronizada"))
       ),
       el(
         "div",
         { style: { display: "flex", gap: "0.5rem", alignItems: "center", flexWrap: "wrap" } },
         expSelect,
-        el("button", { type: "button", class: "btn btn-sm", onClick: () => currentExpId && app.openSimulation(currentExpId) }, "Ver simulación"),
+        el("button", { type: "button", class: "btn btn-sm", onClick: () => currentExpId && app.journey(currentExpId, "viewer") }, "Ver partida"),
         el("button", { type: "button", class: "btn btn-sm", onClick: () => currentExpId && app.openReport(currentExpId) }, "Informe")
       )
     );
