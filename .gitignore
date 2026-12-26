@@ -1,0 +1,45 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+.coverage.*
+htmlcov/
+build/
+dist/
+*.egg-info/
+.venv/
+venv/
+env/
+
+# Local tools and secrets
+.env
+.env.*
+!.env.example
+.vscode/
+.idea/
+node_modules/
+.DS_Store
+Thumbs.db
+Desktop.ini
+*.log
+*.tmp
+*.part
+*.swp
+
+# Runtime experiment outputs: keep only the published scientific datasets
+/runs/*
+!/runs/piloto-001/
+!/runs/exp-demo-v2/
+!/runs/exp-confirm-r[1-5]-coop/
+!/runs/exp-confirm-r[1-5]-nocoop/
+!/runs/validation_candidates_002.json
+/runs/visor.ps1
+
+# Local exports and verification reports
+/Unscripted-piloto-*.zip
+/audit_pilot_check.json
+/validation/results_002_check.json

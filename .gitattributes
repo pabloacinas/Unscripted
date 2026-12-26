@@ -1,0 +1,4 @@
+# Preserve exact bytes across operating systems. Scientific manifests verify
+# SHA-256 of both data artifacts and source code; mixed original LF/CRLF
+# endings are intentional and must not be normalized by Git.
+* -text
