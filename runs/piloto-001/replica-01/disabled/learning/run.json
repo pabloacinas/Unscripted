@@ -1,0 +1,37 @@
+{
+  "schema_version": 1,
+  "status": "completed",
+  "stop_reason": "generation_limit",
+  "generations_completed": 4,
+  "steps": 13580,
+  "cpu_seconds": 3.953125,
+  "wall_seconds": 4.047000000020489,
+  "selected_generation": 0,
+  "selected_model_path": "generation-0000/model",
+  "generations": [
+    {
+      "generation": 0,
+      "champion_id": 1,
+      "model_path": "generation-0000/model",
+      "record_path": "generation-0000/record.json"
+    },
+    {
+      "generation": 1,
+      "champion_id": 0,
+      "model_path": "generation-0001/model",
+      "record_path": "generation-0001/record.json"
+    },
+    {
+      "generation": 2,
+      "champion_id": 0,
+      "model_path": "generation-0002/model",
+      "record_path": "generation-0002/record.json"
+    },
+    {
+      "generation": 3,
+      "champion_id": 0,
+      "model_path": "generation-0003/model",
+      "record_path": "generation-0003/record.json"
+    }
+  ]
+}

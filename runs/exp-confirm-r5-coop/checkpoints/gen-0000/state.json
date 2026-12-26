@@ -1,0 +1,269 @@
+{
+  "generation": 0,
+  "generations_planned": 100,
+  "g0_diversity_l2": null,
+  "steps_cumulative": 0,
+  "cpu_seconds_cumulative": 0.0,
+  "wall_seconds_cumulative": 0.0,
+  "best_waves_ever": 0,
+  "victories_ever": 0,
+  "record_waves": -1,
+  "first_coop_recorded": false,
+  "first_victory_recorded": false,
+  "stopped_highlight_recorded": false,
+  "best_historical_gen": null,
+  "best_historical_key": null,
+  "random_baseline": {
+    "wavesMean": 6.0833,
+    "winRate": 0.0,
+    "survivorsMean": 0.0,
+    "durationMean": 207.83,
+    "fitnessMean": 0.5395,
+    "invalidRate": 0.3506
+  },
+  "lineage": [
+    {
+      "slot": 0,
+      "origin": "init_g0",
+      "parents": []
+    },
+    {
+      "slot": 1,
+      "origin": "init_g0",
+      "parents": []
+    },
+    {
+      "slot": 2,
+      "origin": "init_g0",
+      "parents": []
+    },
+    {
+      "slot": 3,
+      "origin": "init_g0",
+      "parents": []
+    },
+    {
+      "slot": 4,
+      "origin": "init_g0",
+      "parents": []
+    },
+    {
+      "slot": 5,
+      "origin": "init_g0",
+      "parents": []
+    },
+    {
+      "slot": 6,
+      "origin": "init_g0",
+      "parents": []
+    },
+    {
+      "slot": 7,
+      "origin": "init_g0",
+      "parents": []
+    },
+    {
+      "slot": 8,
+      "origin": "init_g0",
+      "parents": []
+    },
+    {
+      "slot": 9,
+      "origin": "init_g0",
+      "parents": []
+    },
+    {
+      "slot": 10,
+      "origin": "init_g0",
+      "parents": []
+    },
+    {
+      "slot": 11,
+      "origin": "init_g0",
+      "parents": []
+    },
+    {
+      "slot": 12,
+      "origin": "init_g0",
+      "parents": []
+    },
+    {
+      "slot": 13,
+      "origin": "init_g0",
+      "parents": []
+    },
+    {
+      "slot": 14,
+      "origin": "init_g0",
+      "parents": []
+    },
+    {
+      "slot": 15,
+      "origin": "init_g0",
+      "parents": []
+    },
+    {
+      "slot": 16,
+      "origin": "init_g0",
+      "parents": []
+    },
+    {
+      "slot": 17,
+      "origin": "init_g0",
+      "parents": []
+    },
+    {
+      "slot": 18,
+      "origin": "init_g0",
+      "parents": []
+    },
+    {
+      "slot": 19,
+      "origin": "init_g0",
+      "parents": []
+    },
+    {
+      "slot": 20,
+      "origin": "init_g0",
+      "parents": []
+    },
+    {
+      "slot": 21,
+      "origin": "init_g0",
+      "parents": []
+    },
+    {
+      "slot": 22,
+      "origin": "init_g0",
+      "parents": []
+    },
+    {
+      "slot": 23,
+      "origin": "init_g0",
+      "parents": []
+    },
+    {
+      "slot": 24,
+      "origin": "init_g0",
+      "parents": []
+    },
+    {
+      "slot": 25,
+      "origin": "init_g0",
+      "parents": []
+    },
+    {
+      "slot": 26,
+      "origin": "init_g0",
+      "parents": []
+    },
+    {
+      "slot": 27,
+      "origin": "init_g0",
+      "parents": []
+    },
+    {
+      "slot": 28,
+      "origin": "init_g0",
+      "parents": []
+    },
+    {
+      "slot": 29,
+      "origin": "init_g0",
+      "parents": []
+    },
+    {
+      "slot": 30,
+      "origin": "init_g0",
+      "parents": []
+    },
+    {
+      "slot": 31,
+      "origin": "init_g0",
+      "parents": []
+    },
+    {
+      "slot": 32,
+      "origin": "init_g0",
+      "parents": []
+    },
+    {
+      "slot": 33,
+      "origin": "init_g0",
+      "parents": []
+    },
+    {
+      "slot": 34,
+      "origin": "init_g0",
+      "parents": []
+    },
+    {
+      "slot": 35,
+      "origin": "init_g0",
+      "parents": []
+    },
+    {
+      "slot": 36,
+      "origin": "init_g0",
+      "parents": []
+    },
+    {
+      "slot": 37,
+      "origin": "init_g0",
+      "parents": []
+    },
+    {
+      "slot": 38,
+      "origin": "init_g0",
+      "parents": []
+    },
+    {
+      "slot": 39,
+      "origin": "init_g0",
+      "parents": []
+    },
+    {
+      "slot": 40,
+      "origin": "init_g0",
+      "parents": []
+    },
+    {
+      "slot": 41,
+      "origin": "init_g0",
+      "parents": []
+    },
+    {
+      "slot": 42,
+      "origin": "init_g0",
+      "parents": []
+    },
+    {
+      "slot": 43,
+      "origin": "init_g0",
+      "parents": []
+    },
+    {
+      "slot": 44,
+      "origin": "init_g0",
+      "parents": []
+    },
+    {
+      "slot": 45,
+      "origin": "init_g0",
+      "parents": []
+    },
+    {
+      "slot": 46,
+      "origin": "init_g0",
+      "parents": []
+    },
+    {
+      "slot": 47,
+      "origin": "init_g0",
+      "parents": []
+    }
+  ],
+  "trainer_state": "ready",
+  "stop_reason": null,
+  "saved_at": "2026-12-26T14:02:32Z"
+}

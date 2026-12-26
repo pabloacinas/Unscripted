@@ -1,0 +1,2809 @@
+{
+  "schema_version": 1,
+  "generation": 1,
+  "candidates": [
+    {
+      "candidate_id": 0,
+      "parent_id": 1,
+      "parent_generation": 0,
+      "origin": "elite",
+      "rank": 1,
+      "training": {
+        "completed": true,
+        "stop_reason": null,
+        "score": {
+          "wins": 0,
+          "win_rate": 0.0,
+          "auxiliary_mean": 0.483,
+          "waves_cleared_mean": 6,
+          "alive_end_mean": 0,
+          "all_alive_steps_mean": 90,
+          "transfer_attempts_mean": 49.5,
+          "transfer_units_mean": 0
+        },
+        "episodes": [
+          {
+            "scenario_id": "base",
+            "seed": 3893320797,
+            "cooperation": false,
+            "max_steps": 300,
+            "steps": 186,
+            "end_reason": "extinction",
+            "won": false,
+            "waves_cleared": 6,
+            "wave_fraction": 0.2,
+            "all_alive_steps": 100,
+            "alive_end": 0,
+            "final_hp_normalized": [
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "auxiliary_score": 0.472,
+            "actions_sha256": "786afe6c28d98a01f614e93e82da34530c8e6be264a94ff5efa10f619d1dc709",
+            "first_death_step": 101,
+            "actions_attempted": [
+              [
+                0,
+                6,
+                0,
+                0,
+                23,
+                46,
+                1,
+                86,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                5,
+                5,
+                9,
+                0,
+                50,
+                5,
+                88,
+                24
+              ],
+              [
+                36,
+                0,
+                2,
+                0,
+                0,
+                0,
+                0,
+                0,
+                118,
+                13
+              ],
+              [
+                0,
+                88,
+                0,
+                0,
+                0,
+                0,
+                0,
+                13,
+                0,
+                0
+              ]
+            ],
+            "actions_applied": [
+              [
+                0,
+                6,
+                0,
+                0,
+                8,
+                4,
+                1,
+                4,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                5,
+                5,
+                9,
+                0,
+                1,
+                4,
+                4,
+                0
+              ],
+              [
+                36,
+                0,
+                2,
+                0,
+                0,
+                0,
+                0,
+                0,
+                4,
+                0
+              ],
+              [
+                0,
+                4,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            ],
+            "transfer_attempts": 37,
+            "transfer_units": 0,
+            "transfer_units_by_agent": [
+              0,
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "scenario_id": "base",
+            "seed": 898367189,
+            "cooperation": false,
+            "max_steps": 300,
+            "steps": 207,
+            "end_reason": "extinction",
+            "won": false,
+            "waves_cleared": 6,
+            "wave_fraction": 0.9,
+            "all_alive_steps": 80,
+            "alive_end": 0,
+            "final_hp_normalized": [
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "auxiliary_score": 0.49400000000000005,
+            "actions_sha256": "619c03b5b53b9893385ebe906fc9a371427450e2b44c29fca4a75ff649c81ded",
+            "first_death_step": 81,
+            "actions_attempted": [
+              [
+                0,
+                7,
+                8,
+                5,
+                13,
+                13,
+                13,
+                148,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                6,
+                1,
+                0,
+                9,
+                2,
+                113,
+                46
+              ],
+              [
+                7,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                7,
+                140,
+                16
+              ],
+              [
+                0,
+                74,
+                0,
+                0,
+                1,
+                0,
+                0,
+                6,
+                0,
+                0
+              ]
+            ],
+            "actions_applied": [
+              [
+                0,
+                7,
+                8,
+                5,
+                13,
+                8,
+                9,
+                4,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                6,
+                1,
+                0,
+                1,
+                1,
+                2,
+                0
+              ],
+              [
+                7,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                8,
+                0
+              ],
+              [
+                0,
+                6,
+                0,
+                0,
+                1,
+                0,
+                0,
+                1,
+                0,
+                0
+              ]
+            ],
+            "transfer_attempts": 62,
+            "transfer_units": 0,
+            "transfer_units_by_agent": [
+              0,
+              0,
+              0,
+              0
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "candidate_id": 1,
+      "parent_id": 2,
+      "parent_generation": 0,
+      "origin": "elite",
+      "rank": 4,
+      "training": {
+        "completed": true,
+        "stop_reason": null,
+        "score": {
+          "wins": 0,
+          "win_rate": 0.0,
+          "auxiliary_mean": 0.4129999999999999,
+          "waves_cleared_mean": 4.5,
+          "alive_end_mean": 0,
+          "all_alive_steps_mean": 109,
+          "transfer_attempts_mean": 155,
+          "transfer_units_mean": 0
+        },
+        "episodes": [
+          {
+            "scenario_id": "base",
+            "seed": 3893320797,
+            "cooperation": false,
+            "max_steps": 300,
+            "steps": 143,
+            "end_reason": "extinction",
+            "won": false,
+            "waves_cleared": 4,
+            "wave_fraction": 0.7666666666666667,
+            "all_alive_steps": 105,
+            "alive_end": 0,
+            "final_hp_normalized": [
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "auxiliary_score": 0.39099999999999996,
+            "actions_sha256": "55779ba857cae4d34e50551c8197f45233cd31d48ab76d54b65b21b92e3304b6",
+            "first_death_step": 106,
+            "actions_attempted": [
+              [
+                20,
+                25,
+                8,
+                0,
+                15,
+                38,
+                0,
+                0,
+                0,
+                8
+              ],
+              [
+                1,
+                1,
+                0,
+                1,
+                0,
+                0,
+                0,
+                2,
+                116,
+                22
+              ],
+              [
+                0,
+                43,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                63
+              ],
+              [
+                0,
+                0,
+                12,
+                5,
+                8,
+                0,
+                0,
+                29,
+                6,
+                67
+              ]
+            ],
+            "actions_applied": [
+              [
+                20,
+                6,
+                8,
+                0,
+                15,
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                1,
+                1,
+                0,
+                1,
+                0,
+                0,
+                0,
+                1,
+                3,
+                0
+              ],
+              [
+                0,
+                6,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                12,
+                5,
+                8,
+                0,
+                0,
+                2,
+                0,
+                0
+              ]
+            ],
+            "transfer_attempts": 160,
+            "transfer_units": 0,
+            "transfer_units_by_agent": [
+              0,
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "scenario_id": "base",
+            "seed": 898367189,
+            "cooperation": false,
+            "max_steps": 300,
+            "steps": 161,
+            "end_reason": "extinction",
+            "won": false,
+            "waves_cleared": 5,
+            "wave_fraction": 0.36666666666666664,
+            "all_alive_steps": 113,
+            "alive_end": 0,
+            "final_hp_normalized": [
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "auxiliary_score": 0.43499999999999994,
+            "actions_sha256": "93c1ed7d78ae9d98e1518b94a0feec531fd89d9c9f0c63ef506e4a131fbcd179",
+            "first_death_step": 114,
+            "actions_attempted": [
+              [
+                17,
+                72,
+                10,
+                0,
+                5,
+                41,
+                2,
+                0,
+                0,
+                14
+              ],
+              [
+                0,
+                2,
+                0,
+                4,
+                2,
+                0,
+                5,
+                0,
+                87,
+                42
+              ],
+              [
+                0,
+                111,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                3
+              ],
+              [
+                0,
+                0,
+                2,
+                1,
+                5,
+                0,
+                0,
+                17,
+                0,
+                91
+              ]
+            ],
+            "actions_applied": [
+              [
+                17,
+                4,
+                10,
+                0,
+                5,
+                2,
+                2,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                2,
+                0,
+                4,
+                2,
+                0,
+                1,
+                0,
+                2,
+                0
+              ],
+              [
+                0,
+                6,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                2,
+                1,
+                5,
+                0,
+                0,
+                2,
+                0,
+                0
+              ]
+            ],
+            "transfer_attempts": 150,
+            "transfer_units": 0,
+            "transfer_units_by_agent": [
+              0,
+              0,
+              0,
+              0
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "candidate_id": 2,
+      "parent_id": 2,
+      "parent_generation": 0,
+      "origin": "mutation",
+      "rank": 6,
+      "training": {
+        "completed": true,
+        "stop_reason": null,
+        "score": {
+          "wins": 0,
+          "win_rate": 0.0,
+          "auxiliary_mean": 0.39449999999999996,
+          "waves_cleared_mean": 4,
+          "alive_end_mean": 0,
+          "all_alive_steps_mean": 108.5,
+          "transfer_attempts_mean": 97.5,
+          "transfer_units_mean": 0
+        },
+        "episodes": [
+          {
+            "scenario_id": "base",
+            "seed": 3893320797,
+            "cooperation": false,
+            "max_steps": 300,
+            "steps": 148,
+            "end_reason": "extinction",
+            "won": false,
+            "waves_cleared": 4,
+            "wave_fraction": 0.9333333333333333,
+            "all_alive_steps": 103,
+            "alive_end": 0,
+            "final_hp_normalized": [
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "auxiliary_score": 0.39899999999999997,
+            "actions_sha256": "4541b170e618fbbdd7379d541539e1cde0fe8783a07664fb4050d1739e1d16d1",
+            "first_death_step": 104,
+            "actions_attempted": [
+              [
+                0,
+                1,
+                26,
+                0,
+                33,
+                23,
+                0,
+                0,
+                21,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                1,
+                0,
+                0,
+                1,
+                1,
+                109,
+                15
+              ],
+              [
+                0,
+                4,
+                1,
+                0,
+                0,
+                0,
+                4,
+                24,
+                0,
+                79
+              ],
+              [
+                0,
+                0,
+                6,
+                6,
+                113,
+                1,
+                0,
+                0,
+                14,
+                8
+              ]
+            ],
+            "actions_applied": [
+              [
+                0,
+                1,
+                26,
+                0,
+                33,
+                2,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                1,
+                0,
+                0,
+                1,
+                0,
+                2,
+                0
+              ],
+              [
+                0,
+                4,
+                1,
+                0,
+                0,
+                0,
+                1,
+                2,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                6,
+                6,
+                14,
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            ],
+            "transfer_attempts": 102,
+            "transfer_units": 0,
+            "transfer_units_by_agent": [
+              0,
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "scenario_id": "base",
+            "seed": 898367189,
+            "cooperation": false,
+            "max_steps": 300,
+            "steps": 138,
+            "end_reason": "extinction",
+            "won": false,
+            "waves_cleared": 4,
+            "wave_fraction": 0.6,
+            "all_alive_steps": 114,
+            "alive_end": 0,
+            "final_hp_normalized": [
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "auxiliary_score": 0.38999999999999996,
+            "actions_sha256": "e7d154a28339dd58913cbd7032d96c61d3aab90a2d51241c9acfeee34966c0ca",
+            "first_death_step": 115,
+            "actions_attempted": [
+              [
+                2,
+                2,
+                40,
+                0,
+                35,
+                53,
+                0,
+                0,
+                0,
+                3
+              ],
+              [
+                0,
+                0,
+                0,
+                1,
+                0,
+                0,
+                0,
+                1,
+                94,
+                25
+              ],
+              [
+                0,
+                22,
+                3,
+                1,
+                0,
+                0,
+                37,
+                68,
+                0,
+                7
+              ],
+              [
+                0,
+                3,
+                0,
+                4,
+                42,
+                8,
+                0,
+                0,
+                0,
+                58
+              ]
+            ],
+            "actions_applied": [
+              [
+                2,
+                2,
+                40,
+                0,
+                35,
+                3,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                1,
+                0,
+                0,
+                0,
+                0,
+                1,
+                0
+              ],
+              [
+                0,
+                7,
+                3,
+                1,
+                0,
+                0,
+                1,
+                4,
+                0,
+                0
+              ],
+              [
+                0,
+                3,
+                0,
+                4,
+                6,
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            ],
+            "transfer_attempts": 93,
+            "transfer_units": 0,
+            "transfer_units_by_agent": [
+              0,
+              0,
+              0,
+              0
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "candidate_id": 3,
+      "parent_id": 2,
+      "parent_generation": 0,
+      "origin": "mutation",
+      "rank": 5,
+      "training": {
+        "completed": true,
+        "stop_reason": null,
+        "score": {
+          "wins": 0,
+          "win_rate": 0.0,
+          "auxiliary_mean": 0.40750000000000003,
+          "waves_cleared_mean": 5,
+          "alive_end_mean": 0,
+          "all_alive_steps_mean": 84.5,
+          "transfer_attempts_mean": 142,
+          "transfer_units_mean": 0
+        },
+        "episodes": [
+          {
+            "scenario_id": "base",
+            "seed": 3893320797,
+            "cooperation": false,
+            "max_steps": 300,
+            "steps": 166,
+            "end_reason": "extinction",
+            "won": false,
+            "waves_cleared": 5,
+            "wave_fraction": 0.5333333333333333,
+            "all_alive_steps": 89,
+            "alive_end": 0,
+            "final_hp_normalized": [
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "auxiliary_score": 0.42100000000000004,
+            "actions_sha256": "e7c62d7a88b43e10a7bd0574e5aa91197b91ec6cd6ccf0a04cf94d866891553d",
+            "first_death_step": 90,
+            "actions_attempted": [
+              [
+                0,
+                1,
+                0,
+                0,
+                61,
+                20,
+                4,
+                0,
+                0,
+                4
+              ],
+              [
+                0,
+                17,
+                0,
+                12,
+                1,
+                0,
+                31,
+                3,
+                69,
+                33
+              ],
+              [
+                0,
+                100,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                6
+              ],
+              [
+                0,
+                0,
+                8,
+                5,
+                8,
+                0,
+                0,
+                0,
+                6,
+                91
+              ]
+            ],
+            "actions_applied": [
+              [
+                0,
+                1,
+                0,
+                0,
+                8,
+                3,
+                1,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                16,
+                0,
+                12,
+                1,
+                0,
+                1,
+                3,
+                5,
+                0
+              ],
+              [
+                0,
+                6,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                6,
+                5,
+                8,
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            ],
+            "transfer_attempts": 134,
+            "transfer_units": 0,
+            "transfer_units_by_agent": [
+              0,
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "scenario_id": "base",
+            "seed": 898367189,
+            "cooperation": false,
+            "max_steps": 300,
+            "steps": 157,
+            "end_reason": "extinction",
+            "won": false,
+            "waves_cleared": 5,
+            "wave_fraction": 0.23333333333333334,
+            "all_alive_steps": 80,
+            "alive_end": 0,
+            "final_hp_normalized": [
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "auxiliary_score": 0.394,
+            "actions_sha256": "f730acb9d9aa9ffaeaf45d8f655846339ba14393b09e881f0df5aad813ddfa4b",
+            "first_death_step": 81,
+            "actions_attempted": [
+              [
+                0,
+                0,
+                10,
+                0,
+                16,
+                76,
+                0,
+                0,
+                0,
+                14
+              ],
+              [
+                0,
+                11,
+                0,
+                8,
+                2,
+                0,
+                7,
+                0,
+                42,
+                43
+              ],
+              [
+                0,
+                33,
+                0,
+                0,
+                0,
+                0,
+                1,
+                16,
+                0,
+                31
+              ],
+              [
+                0,
+                2,
+                28,
+                2,
+                21,
+                8,
+                0,
+                0,
+                34,
+                62
+              ]
+            ],
+            "actions_applied": [
+              [
+                0,
+                0,
+                10,
+                0,
+                16,
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                11,
+                0,
+                8,
+                2,
+                0,
+                1,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                6,
+                0,
+                0,
+                0,
+                0,
+                1,
+                2,
+                0,
+                0
+              ],
+              [
+                0,
+                2,
+                13,
+                2,
+                19,
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            ],
+            "transfer_attempts": 150,
+            "transfer_units": 0,
+            "transfer_units_by_agent": [
+              0,
+              0,
+              0,
+              0
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "candidate_id": 4,
+      "parent_id": 3,
+      "parent_generation": 0,
+      "origin": "mutation",
+      "rank": 2,
+      "training": {
+        "completed": true,
+        "stop_reason": null,
+        "score": {
+          "wins": 0,
+          "win_rate": 0.0,
+          "auxiliary_mean": 0.43600000000000005,
+          "waves_cleared_mean": 5,
+          "alive_end_mean": 0,
+          "all_alive_steps_mean": 99,
+          "transfer_attempts_mean": 32,
+          "transfer_units_mean": 0
+        },
+        "episodes": [
+          {
+            "scenario_id": "base",
+            "seed": 3893320797,
+            "cooperation": false,
+            "max_steps": 300,
+            "steps": 171,
+            "end_reason": "extinction",
+            "won": false,
+            "waves_cleared": 5,
+            "wave_fraction": 0.7,
+            "all_alive_steps": 116,
+            "alive_end": 0,
+            "final_hp_normalized": [
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "auxiliary_score": 0.458,
+            "actions_sha256": "cb220b21f063882de9721339509f6e176a1a4d946ac0848cfeb3966ed86f3d6c",
+            "first_death_step": 117,
+            "actions_attempted": [
+              [
+                48,
+                6,
+                0,
+                0,
+                0,
+                35,
+                28,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                4,
+                10,
+                4,
+                3,
+                7,
+                0,
+                100,
+                17
+              ],
+              [
+                0,
+                0,
+                0,
+                108,
+                18,
+                0,
+                35,
+                0,
+                10,
+                0
+              ],
+              [
+                25,
+                0,
+                0,
+                0,
+                8,
+                2,
+                0,
+                39,
+                54,
+                0
+              ]
+            ],
+            "actions_applied": [
+              [
+                48,
+                6,
+                0,
+                0,
+                0,
+                3,
+                4,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                4,
+                6,
+                4,
+                3,
+                4,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                4,
+                6,
+                0,
+                1,
+                0,
+                0,
+                0
+              ],
+              [
+                25,
+                0,
+                0,
+                0,
+                8,
+                0,
+                0,
+                1,
+                2,
+                0
+              ]
+            ],
+            "transfer_attempts": 17,
+            "transfer_units": 0,
+            "transfer_units_by_agent": [
+              0,
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "scenario_id": "base",
+            "seed": 898367189,
+            "cooperation": false,
+            "max_steps": 300,
+            "steps": 166,
+            "end_reason": "extinction",
+            "won": false,
+            "waves_cleared": 5,
+            "wave_fraction": 0.5333333333333333,
+            "all_alive_steps": 82,
+            "alive_end": 0,
+            "final_hp_normalized": [
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "auxiliary_score": 0.41400000000000003,
+            "actions_sha256": "69d028eedb76c158406549f6e797d314ce31ba9387f72e640331bff536bd5bf6",
+            "first_death_step": 83,
+            "actions_attempted": [
+              [
+                0,
+                3,
+                0,
+                0,
+                2,
+                27,
+                0,
+                13,
+                0,
+                38
+              ],
+              [
+                0,
+                0,
+                1,
+                3,
+                16,
+                34,
+                36,
+                0,
+                52,
+                9
+              ],
+              [
+                0,
+                0,
+                0,
+                77,
+                4,
+                0,
+                37,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                1,
+                3,
+                0,
+                14,
+                7,
+                34,
+                50,
+                57,
+                0
+              ]
+            ],
+            "actions_applied": [
+              [
+                0,
+                3,
+                0,
+                0,
+                2,
+                0,
+                0,
+                1,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                1,
+                3,
+                9,
+                0,
+                1,
+                0,
+                1,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                4,
+                4,
+                0,
+                1,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                1,
+                3,
+                0,
+                9,
+                3,
+                1,
+                1,
+                0,
+                0
+              ]
+            ],
+            "transfer_attempts": 47,
+            "transfer_units": 0,
+            "transfer_units_by_agent": [
+              0,
+              0,
+              0,
+              0
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "candidate_id": 5,
+      "parent_id": 2,
+      "parent_generation": 0,
+      "origin": "mutation",
+      "rank": 8,
+      "training": {
+        "completed": true,
+        "stop_reason": null,
+        "score": {
+          "wins": 0,
+          "win_rate": 0.0,
+          "auxiliary_mean": 0.3555,
+          "waves_cleared_mean": 4,
+          "alive_end_mean": 0,
+          "all_alive_steps_mean": 67.5,
+          "transfer_attempts_mean": 194,
+          "transfer_units_mean": 0
+        },
+        "episodes": [
+          {
+            "scenario_id": "base",
+            "seed": 3893320797,
+            "cooperation": false,
+            "max_steps": 300,
+            "steps": 143,
+            "end_reason": "extinction",
+            "won": false,
+            "waves_cleared": 4,
+            "wave_fraction": 0.7666666666666667,
+            "all_alive_steps": 57,
+            "alive_end": 0,
+            "final_hp_normalized": [
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "auxiliary_score": 0.34299999999999997,
+            "actions_sha256": "378e7ea53d2dda5e3ba536eeff77769835cccbf6f8a91e4835f2d48b1b0cbdef",
+            "first_death_step": 58,
+            "actions_attempted": [
+              [
+                11,
+                41,
+                0,
+                0,
+                0,
+                1,
+                0,
+                0,
+                0,
+                5
+              ],
+              [
+                1,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                1,
+                120,
+                21
+              ],
+              [
+                0,
+                40,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                75
+              ],
+              [
+                0,
+                0,
+                7,
+                5,
+                3,
+                0,
+                0,
+                20,
+                4,
+                88
+              ]
+            ],
+            "actions_applied": [
+              [
+                11,
+                6,
+                0,
+                0,
+                0,
+                1,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                1,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                1,
+                3,
+                0
+              ],
+              [
+                0,
+                6,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                7,
+                5,
+                3,
+                0,
+                0,
+                2,
+                0,
+                0
+              ]
+            ],
+            "transfer_attempts": 189,
+            "transfer_units": 0,
+            "transfer_units_by_agent": [
+              0,
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "scenario_id": "base",
+            "seed": 898367189,
+            "cooperation": false,
+            "max_steps": 300,
+            "steps": 145,
+            "end_reason": "extinction",
+            "won": false,
+            "waves_cleared": 4,
+            "wave_fraction": 0.8333333333333334,
+            "all_alive_steps": 78,
+            "alive_end": 0,
+            "final_hp_normalized": [
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "auxiliary_score": 0.368,
+            "actions_sha256": "3c69213fa950f88cc299d1894f434cafb4249053761bdc47da4b5cbbabb807e6",
+            "first_death_step": 79,
+            "actions_attempted": [
+              [
+                20,
+                14,
+                7,
+                0,
+                6,
+                28,
+                0,
+                0,
+                0,
+                4
+              ],
+              [
+                0,
+                0,
+                0,
+                2,
+                0,
+                0,
+                17,
+                3,
+                90,
+                24
+              ],
+              [
+                0,
+                42,
+                0,
+                3,
+                0,
+                0,
+                36,
+                1,
+                0,
+                63
+              ],
+              [
+                0,
+                0,
+                0,
+                2,
+                0,
+                0,
+                0,
+                2,
+                0,
+                108
+              ]
+            ],
+            "actions_applied": [
+              [
+                20,
+                4,
+                7,
+                0,
+                6,
+                3,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                2,
+                0,
+                0,
+                1,
+                1,
+                1,
+                0
+              ],
+              [
+                0,
+                9,
+                0,
+                3,
+                0,
+                0,
+                1,
+                1,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                2,
+                0,
+                0,
+                0,
+                1,
+                0,
+                0
+              ]
+            ],
+            "transfer_attempts": 199,
+            "transfer_units": 0,
+            "transfer_units_by_agent": [
+              0,
+              0,
+              0,
+              0
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "candidate_id": 6,
+      "parent_id": 3,
+      "parent_generation": 0,
+      "origin": "mutation",
+      "rank": 7,
+      "training": {
+        "completed": true,
+        "stop_reason": null,
+        "score": {
+          "wins": 0,
+          "win_rate": 0.0,
+          "auxiliary_mean": 0.3685,
+          "waves_cleared_mean": 4,
+          "alive_end_mean": 0,
+          "all_alive_steps_mean": 82.5,
+          "transfer_attempts_mean": 39.5,
+          "transfer_units_mean": 0
+        },
+        "episodes": [
+          {
+            "scenario_id": "base",
+            "seed": 3893320797,
+            "cooperation": false,
+            "max_steps": 300,
+            "steps": 148,
+            "end_reason": "extinction",
+            "won": false,
+            "waves_cleared": 4,
+            "wave_fraction": 0.9333333333333333,
+            "all_alive_steps": 85,
+            "alive_end": 0,
+            "final_hp_normalized": [
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "auxiliary_score": 0.381,
+            "actions_sha256": "f4cadb73027e7b3c75a02be2155213a5f1f8356bd74dfe6766af073193f2ff89",
+            "first_death_step": 86,
+            "actions_attempted": [
+              [
+                5,
+                6,
+                0,
+                0,
+                0,
+                1,
+                98,
+                0,
+                0,
+                0
+              ],
+              [
+                3,
+                0,
+                3,
+                6,
+                5,
+                27,
+                1,
+                0,
+                78,
+                25
+              ],
+              [
+                0,
+                0,
+                0,
+                72,
+                0,
+                1,
+                54,
+                0,
+                8,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                1,
+                0,
+                50,
+                21,
+                14,
+                0
+              ]
+            ],
+            "actions_applied": [
+              [
+                5,
+                6,
+                0,
+                0,
+                0,
+                1,
+                2,
+                0,
+                0,
+                0
+              ],
+              [
+                3,
+                0,
+                3,
+                6,
+                5,
+                4,
+                1,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                4,
+                0,
+                1,
+                1,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                1,
+                0,
+                1,
+                1,
+                0,
+                0
+              ]
+            ],
+            "transfer_attempts": 25,
+            "transfer_units": 0,
+            "transfer_units_by_agent": [
+              0,
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "scenario_id": "base",
+            "seed": 898367189,
+            "cooperation": false,
+            "max_steps": 300,
+            "steps": 138,
+            "end_reason": "extinction",
+            "won": false,
+            "waves_cleared": 4,
+            "wave_fraction": 0.6,
+            "all_alive_steps": 80,
+            "alive_end": 0,
+            "final_hp_normalized": [
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "auxiliary_score": 0.356,
+            "actions_sha256": "e61272b6bd89821de5a464fce2a9a4a1b2715c946bc5e2c0274b708a4fdb8b15",
+            "first_death_step": 81,
+            "actions_attempted": [
+              [
+                29,
+                4,
+                0,
+                0,
+                0,
+                2,
+                46,
+                0,
+                0,
+                0
+              ],
+              [
+                4,
+                0,
+                2,
+                2,
+                0,
+                58,
+                0,
+                0,
+                18,
+                54
+              ],
+              [
+                0,
+                0,
+                0,
+                21,
+                0,
+                0,
+                96,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                6,
+                15,
+                66,
+                18,
+                11,
+                0
+              ]
+            ],
+            "actions_applied": [
+              [
+                29,
+                4,
+                0,
+                0,
+                0,
+                2,
+                3,
+                0,
+                0,
+                0
+              ],
+              [
+                4,
+                0,
+                2,
+                2,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                4,
+                0,
+                0,
+                1,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                6,
+                0,
+                1,
+                1,
+                0,
+                0
+              ]
+            ],
+            "transfer_attempts": 54,
+            "transfer_units": 0,
+            "transfer_units_by_agent": [
+              0,
+              0,
+              0,
+              0
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "candidate_id": 7,
+      "parent_id": 6,
+      "parent_generation": 0,
+      "origin": "mutation",
+      "rank": 3,
+      "training": {
+        "completed": true,
+        "stop_reason": null,
+        "score": {
+          "wins": 0,
+          "win_rate": 0.0,
+          "auxiliary_mean": 0.4355,
+          "waves_cleared_mean": 5,
+          "alive_end_mean": 0,
+          "all_alive_steps_mean": 91.5,
+          "transfer_attempts_mean": 22.5,
+          "transfer_units_mean": 0
+        },
+        "episodes": [
+          {
+            "scenario_id": "base",
+            "seed": 3893320797,
+            "cooperation": false,
+            "max_steps": 300,
+            "steps": 171,
+            "end_reason": "extinction",
+            "won": false,
+            "waves_cleared": 5,
+            "wave_fraction": 0.7,
+            "all_alive_steps": 100,
+            "alive_end": 0,
+            "final_hp_normalized": [
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "auxiliary_score": 0.442,
+            "actions_sha256": "413c82051ba68af33e329c199af11a0469fdbac8734df60b2315b142aa805449",
+            "first_death_step": 101,
+            "actions_attempted": [
+              [
+                0,
+                17,
+                0,
+                1,
+                0,
+                0,
+                81,
+                0,
+                0,
+                2
+              ],
+              [
+                0,
+                105,
+                0,
+                0,
+                2,
+                0,
+                6,
+                0,
+                7,
+                0
+              ],
+              [
+                4,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                167,
+                0
+              ],
+              [
+                11,
+                10,
+                0,
+                2,
+                44,
+                4,
+                48,
+                0,
+                0,
+                15
+              ]
+            ],
+            "actions_applied": [
+              [
+                0,
+                7,
+                0,
+                1,
+                0,
+                0,
+                1,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                4,
+                0,
+                0,
+                2,
+                0,
+                1,
+                0,
+                0,
+                0
+              ],
+              [
+                4,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                8,
+                0
+              ],
+              [
+                11,
+                6,
+                0,
+                2,
+                8,
+                0,
+                1,
+                0,
+                0,
+                0
+              ]
+            ],
+            "transfer_attempts": 17,
+            "transfer_units": 0,
+            "transfer_units_by_agent": [
+              0,
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "scenario_id": "base",
+            "seed": 898367189,
+            "cooperation": false,
+            "max_steps": 300,
+            "steps": 173,
+            "end_reason": "extinction",
+            "won": false,
+            "waves_cleared": 5,
+            "wave_fraction": 0.7666666666666667,
+            "all_alive_steps": 83,
+            "alive_end": 0,
+            "final_hp_normalized": [
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "auxiliary_score": 0.429,
+            "actions_sha256": "49e61942712c716078c64fe2d18e779327667a2b910214194485da1a79a77ad2",
+            "first_death_step": 84,
+            "actions_attempted": [
+              [
+                0,
+                32,
+                2,
+                16,
+                0,
+                0,
+                28,
+                0,
+                0,
+                6
+              ],
+              [
+                14,
+                23,
+                0,
+                0,
+                0,
+                0,
+                4,
+                0,
+                126,
+                0
+              ],
+              [
+                14,
+                1,
+                0,
+                0,
+                1,
+                0,
+                0,
+                2,
+                155,
+                0
+              ],
+              [
+                34,
+                5,
+                0,
+                2,
+                39,
+                5,
+                58,
+                0,
+                0,
+                22
+              ]
+            ],
+            "actions_applied": [
+              [
+                0,
+                20,
+                2,
+                16,
+                0,
+                0,
+                1,
+                0,
+                0,
+                0
+              ],
+              [
+                14,
+                4,
+                0,
+                0,
+                0,
+                0,
+                1,
+                0,
+                2,
+                0
+              ],
+              [
+                14,
+                1,
+                0,
+                0,
+                1,
+                0,
+                0,
+                2,
+                8,
+                0
+              ],
+              [
+                34,
+                5,
+                0,
+                2,
+                6,
+                1,
+                2,
+                0,
+                0,
+                0
+              ]
+            ],
+            "transfer_attempts": 28,
+            "transfer_units": 0,
+            "transfer_units_by_agent": [
+              0,
+              0,
+              0,
+              0
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "validation": {
+    "completed": true,
+    "stop_reason": null,
+    "score": {
+      "wins": 0,
+      "win_rate": 0.0,
+      "auxiliary_mean": 0.45299999999999996,
+      "waves_cleared_mean": 5.5,
+      "alive_end_mean": 0,
+      "all_alive_steps_mean": 90,
+      "transfer_attempts_mean": 27.5,
+      "transfer_units_mean": 0
+    },
+    "episodes": [
+      {
+        "scenario_id": "base",
+        "seed": 2972324245,
+        "cooperation": false,
+        "max_steps": 300,
+        "steps": 176,
+        "end_reason": "extinction",
+        "won": false,
+        "waves_cleared": 5,
+        "wave_fraction": 0.8666666666666667,
+        "all_alive_steps": 111,
+        "alive_end": 0,
+        "final_hp_normalized": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "auxiliary_score": 0.46299999999999997,
+        "actions_sha256": "a92df37db3e2f453e1cf64b50079796d1095bf3c55c6c811508b189cfb6233b9",
+        "first_death_step": 112,
+        "actions_attempted": [
+          [
+            0,
+            3,
+            8,
+            0,
+            0,
+            72,
+            9,
+            49,
+            0,
+            7
+          ],
+          [
+            0,
+            0,
+            4,
+            6,
+            0,
+            0,
+            84,
+            14,
+            54,
+            14
+          ],
+          [
+            30,
+            0,
+            5,
+            0,
+            0,
+            0,
+            0,
+            3,
+            93,
+            37
+          ],
+          [
+            0,
+            105,
+            0,
+            0,
+            4,
+            3,
+            0,
+            0,
+            0,
+            0
+          ]
+        ],
+        "actions_applied": [
+          [
+            0,
+            3,
+            8,
+            0,
+            0,
+            5,
+            6,
+            2,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            4,
+            6,
+            0,
+            0,
+            1,
+            3,
+            2,
+            0
+          ],
+          [
+            30,
+            0,
+            5,
+            0,
+            0,
+            0,
+            0,
+            2,
+            4,
+            0
+          ],
+          [
+            0,
+            6,
+            0,
+            0,
+            4,
+            3,
+            0,
+            0,
+            0,
+            0
+          ]
+        ],
+        "transfer_attempts": 58,
+        "transfer_units": 0,
+        "transfer_units_by_agent": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "scenario_id": "base",
+        "seed": 2049271681,
+        "cooperation": false,
+        "max_steps": 300,
+        "steps": 176,
+        "end_reason": "extinction",
+        "won": false,
+        "waves_cleared": 5,
+        "wave_fraction": 0.8666666666666667,
+        "all_alive_steps": 57,
+        "alive_end": 0,
+        "final_hp_normalized": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "auxiliary_score": 0.409,
+        "actions_sha256": "62f917af77a5abb605f8f750f1f23ad41e66d312f0917336773765fb860074fb",
+        "first_death_step": 58,
+        "actions_attempted": [
+          [
+            0,
+            3,
+            1,
+            0,
+            1,
+            16,
+            0,
+            86,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            40,
+            5,
+            62,
+            11
+          ],
+          [
+            0,
+            0,
+            18,
+            0,
+            0,
+            0,
+            0,
+            5,
+            152,
+            1
+          ],
+          [
+            0,
+            51,
+            0,
+            0,
+            2,
+            0,
+            0,
+            5,
+            0,
+            0
+          ]
+        ],
+        "actions_applied": [
+          [
+            0,
+            3,
+            1,
+            0,
+            1,
+            0,
+            0,
+            2,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            1,
+            1,
+            0
+          ],
+          [
+            0,
+            0,
+            6,
+            0,
+            0,
+            0,
+            0,
+            0,
+            7,
+            0
+          ],
+          [
+            0,
+            4,
+            0,
+            0,
+            2,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        ],
+        "transfer_attempts": 12,
+        "transfer_units": 0,
+        "transfer_units_by_agent": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "scenario_id": "base",
+        "seed": 2130926141,
+        "cooperation": false,
+        "max_steps": 300,
+        "steps": 192,
+        "end_reason": "extinction",
+        "won": false,
+        "waves_cleared": 6,
+        "wave_fraction": 0.4,
+        "all_alive_steps": 108,
+        "alive_end": 0,
+        "final_hp_normalized": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "auxiliary_score": 0.492,
+        "actions_sha256": "5d21c0fc5a8762fa8f4a0c419af6ac540660be190a16ebb6f656ae1ca672db6a",
+        "first_death_step": 109,
+        "actions_attempted": [
+          [
+            0,
+            5,
+            4,
+            0,
+            1,
+            29,
+            16,
+            84,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            61,
+            19,
+            92,
+            0
+          ],
+          [
+            24,
+            0,
+            2,
+            0,
+            0,
+            0,
+            0,
+            1,
+            154,
+            11
+          ],
+          [
+            0,
+            102,
+            0,
+            0,
+            2,
+            0,
+            0,
+            5,
+            0,
+            0
+          ]
+        ],
+        "actions_applied": [
+          [
+            0,
+            5,
+            4,
+            0,
+            1,
+            8,
+            6,
+            2,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            1,
+            2,
+            7,
+            0
+          ],
+          [
+            24,
+            0,
+            2,
+            0,
+            0,
+            0,
+            0,
+            0,
+            3,
+            0
+          ],
+          [
+            0,
+            4,
+            0,
+            0,
+            2,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        ],
+        "transfer_attempts": 11,
+        "transfer_units": 0,
+        "transfer_units_by_agent": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "scenario_id": "base",
+        "seed": 1976633247,
+        "cooperation": false,
+        "max_steps": 300,
+        "steps": 182,
+        "end_reason": "extinction",
+        "won": false,
+        "waves_cleared": 6,
+        "wave_fraction": 0.06666666666666667,
+        "all_alive_steps": 84,
+        "alive_end": 0,
+        "final_hp_normalized": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "auxiliary_score": 0.448,
+        "actions_sha256": "b07fe60843862320f9ad34e53f32b2b7c1b451eedc9bbe45da16aa64319402d5",
+        "first_death_step": 85,
+        "actions_attempted": [
+          [
+            0,
+            0,
+            2,
+            1,
+            0,
+            47,
+            25,
+            73,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            2,
+            0,
+            0,
+            4,
+            0,
+            163,
+            0
+          ],
+          [
+            10,
+            0,
+            4,
+            0,
+            0,
+            0,
+            0,
+            0,
+            139,
+            29
+          ],
+          [
+            0,
+            74,
+            0,
+            0,
+            2,
+            0,
+            0,
+            9,
+            0,
+            0
+          ]
+        ],
+        "actions_applied": [
+          [
+            0,
+            0,
+            2,
+            1,
+            0,
+            6,
+            7,
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            2,
+            0,
+            0,
+            1,
+            0,
+            4,
+            0
+          ],
+          [
+            10,
+            0,
+            4,
+            0,
+            0,
+            0,
+            0,
+            0,
+            7,
+            0
+          ],
+          [
+            0,
+            4,
+            0,
+            0,
+            2,
+            0,
+            0,
+            1,
+            0,
+            0
+          ]
+        ],
+        "transfer_attempts": 29,
+        "transfer_units": 0,
+        "transfer_units_by_agent": [
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    ]
+  },
+  "champion_id": 0,
+  "model_path": "model",
+  "params_sha256": "987e3dcbf4021085550b5cdae9094eb10f1163b7e90c4d4dcfc5ed00456993e3"
+}

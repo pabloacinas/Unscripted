@@ -1,0 +1,4 @@
+{"kind": "record", "generation": 0, "message": "Nuevo récord en validación: 8 oleadas completadas (media 6.42).", "episodeId": "gen-0000", "timestamp": "2026-12-26T14:06:32Z", "wavesBest": 8, "wavesMean": 6.4167}
+{"kind": "record", "generation": 6, "message": "Nuevo récord en validación: 9 oleadas completadas (media 7.25).", "episodeId": "gen-0006", "timestamp": "2026-12-26T14:06:43Z", "wavesBest": 9, "wavesMean": 7.25}
+{"kind": "record", "generation": 11, "message": "Nuevo récord en validación: 10 oleadas completadas (media 8.17).", "episodeId": "gen-0011", "timestamp": "2026-12-26T14:06:54Z", "wavesBest": 10, "wavesMean": 8.1667}
+{"kind": "first_victory", "generation": 90, "message": "Primera victoria completa en validación (1/12 episodios con los 4 protagonistas vivos).", "episodeId": "gen-0090", "timestamp": "2026-12-26T14:09:57Z", "wins": 1}

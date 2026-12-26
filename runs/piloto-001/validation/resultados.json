@@ -1,0 +1,1392 @@
+{
+  "summaries": [
+    {
+      "replica": 1,
+      "family": "base",
+      "arm": "azar",
+      "planned": 4,
+      "valid": 4,
+      "wins": 0,
+      "win_rate": 0.0,
+      "win_rate_bounds": [
+        0.0,
+        0.0
+      ],
+      "mean_waves": 6,
+      "mean_alive_end": 0,
+      "give_attempts": 268,
+      "give_effective": 14,
+      "food_given": 14,
+      "live_decision_ticks": 2770,
+      "mean_first_death_if_observed": 140.75
+    },
+    {
+      "replica": 1,
+      "family": "base",
+      "arm": "g0",
+      "planned": 4,
+      "valid": 4,
+      "wins": 0,
+      "win_rate": 0.0,
+      "win_rate_bounds": [
+        0.0,
+        0.0
+      ],
+      "mean_waves": 5.75,
+      "mean_alive_end": 0,
+      "give_attempts": 159,
+      "give_effective": 0,
+      "food_given": 0,
+      "live_decision_ticks": 2340,
+      "mean_first_death_if_observed": 91.25
+    },
+    {
+      "replica": 1,
+      "family": "base",
+      "arm": "seleccionado",
+      "planned": 4,
+      "valid": 4,
+      "wins": 0,
+      "win_rate": 0.0,
+      "win_rate_bounds": [
+        0.0,
+        0.0
+      ],
+      "mean_waves": 5.75,
+      "mean_alive_end": 0,
+      "give_attempts": 159,
+      "give_effective": 0,
+      "food_given": 0,
+      "live_decision_ticks": 2340,
+      "mean_first_death_if_observed": 91.25
+    },
+    {
+      "replica": 1,
+      "family": "base",
+      "arm": "ablacion",
+      "planned": 4,
+      "valid": 4,
+      "wins": 0,
+      "win_rate": 0.0,
+      "win_rate_bounds": [
+        0.0,
+        0.0
+      ],
+      "mean_waves": 5.75,
+      "mean_alive_end": 0,
+      "give_attempts": 159,
+      "give_effective": 0,
+      "food_given": 0,
+      "live_decision_ticks": 2340,
+      "mean_first_death_if_observed": 91.25
+    },
+    {
+      "replica": 1,
+      "family": "base",
+      "arm": "reentrenado",
+      "planned": 4,
+      "valid": 4,
+      "wins": 0,
+      "win_rate": 0.0,
+      "win_rate_bounds": [
+        0.0,
+        0.0
+      ],
+      "mean_waves": 5.75,
+      "mean_alive_end": 0,
+      "give_attempts": 159,
+      "give_effective": 0,
+      "food_given": 0,
+      "live_decision_ticks": 2340,
+      "mean_first_death_if_observed": 91.25
+    },
+    {
+      "replica": 1,
+      "family": "sparse",
+      "arm": "azar",
+      "planned": 2,
+      "valid": 2,
+      "wins": 0,
+      "win_rate": 0.0,
+      "win_rate_bounds": [
+        0.0,
+        0.0
+      ],
+      "mean_waves": 6.5,
+      "mean_alive_end": 0,
+      "give_attempts": 140,
+      "give_effective": 8,
+      "food_given": 8,
+      "live_decision_ticks": 1387,
+      "mean_first_death_if_observed": 136
+    },
+    {
+      "replica": 1,
+      "family": "sparse",
+      "arm": "g0",
+      "planned": 2,
+      "valid": 2,
+      "wins": 0,
+      "win_rate": 0.0,
+      "win_rate_bounds": [
+        0.0,
+        0.0
+      ],
+      "mean_waves": 5,
+      "mean_alive_end": 0,
+      "give_attempts": 104,
+      "give_effective": 0,
+      "food_given": 0,
+      "live_decision_ticks": 1225,
+      "mean_first_death_if_observed": 131
+    },
+    {
+      "replica": 1,
+      "family": "sparse",
+      "arm": "seleccionado",
+      "planned": 2,
+      "valid": 2,
+      "wins": 0,
+      "win_rate": 0.0,
+      "win_rate_bounds": [
+        0.0,
+        0.0
+      ],
+      "mean_waves": 5,
+      "mean_alive_end": 0,
+      "give_attempts": 104,
+      "give_effective": 0,
+      "food_given": 0,
+      "live_decision_ticks": 1225,
+      "mean_first_death_if_observed": 131
+    },
+    {
+      "replica": 1,
+      "family": "sparse",
+      "arm": "ablacion",
+      "planned": 2,
+      "valid": 2,
+      "wins": 0,
+      "win_rate": 0.0,
+      "win_rate_bounds": [
+        0.0,
+        0.0
+      ],
+      "mean_waves": 5,
+      "mean_alive_end": 0,
+      "give_attempts": 104,
+      "give_effective": 0,
+      "food_given": 0,
+      "live_decision_ticks": 1225,
+      "mean_first_death_if_observed": 131
+    },
+    {
+      "replica": 1,
+      "family": "sparse",
+      "arm": "reentrenado",
+      "planned": 2,
+      "valid": 2,
+      "wins": 0,
+      "win_rate": 0.0,
+      "win_rate_bounds": [
+        0.0,
+        0.0
+      ],
+      "mean_waves": 5,
+      "mean_alive_end": 0,
+      "give_attempts": 104,
+      "give_effective": 0,
+      "food_given": 0,
+      "live_decision_ticks": 1225,
+      "mean_first_death_if_observed": 131
+    },
+    {
+      "replica": 1,
+      "family": "rush",
+      "arm": "azar",
+      "planned": 2,
+      "valid": 2,
+      "wins": 0,
+      "win_rate": 0.0,
+      "win_rate_bounds": [
+        0.0,
+        0.0
+      ],
+      "mean_waves": 6,
+      "mean_alive_end": 0,
+      "give_attempts": 117,
+      "give_effective": 4,
+      "food_given": 4,
+      "live_decision_ticks": 1225,
+      "mean_first_death_if_observed": 101
+    },
+    {
+      "replica": 1,
+      "family": "rush",
+      "arm": "g0",
+      "planned": 2,
+      "valid": 2,
+      "wins": 0,
+      "win_rate": 0.0,
+      "win_rate_bounds": [
+        0.0,
+        0.0
+      ],
+      "mean_waves": 4.5,
+      "mean_alive_end": 0,
+      "give_attempts": 41,
+      "give_effective": 1,
+      "food_given": 1,
+      "live_decision_ticks": 975,
+      "mean_first_death_if_observed": 80.5
+    },
+    {
+      "replica": 1,
+      "family": "rush",
+      "arm": "seleccionado",
+      "planned": 2,
+      "valid": 2,
+      "wins": 0,
+      "win_rate": 0.0,
+      "win_rate_bounds": [
+        0.0,
+        0.0
+      ],
+      "mean_waves": 4.5,
+      "mean_alive_end": 0,
+      "give_attempts": 41,
+      "give_effective": 1,
+      "food_given": 1,
+      "live_decision_ticks": 975,
+      "mean_first_death_if_observed": 80.5
+    },
+    {
+      "replica": 1,
+      "family": "rush",
+      "arm": "ablacion",
+      "planned": 2,
+      "valid": 2,
+      "wins": 0,
+      "win_rate": 0.0,
+      "win_rate_bounds": [
+        0.0,
+        0.0
+      ],
+      "mean_waves": 4,
+      "mean_alive_end": 0,
+      "give_attempts": 35,
+      "give_effective": 0,
+      "food_given": 0,
+      "live_decision_ticks": 946,
+      "mean_first_death_if_observed": 80.5
+    },
+    {
+      "replica": 1,
+      "family": "rush",
+      "arm": "reentrenado",
+      "planned": 2,
+      "valid": 2,
+      "wins": 0,
+      "win_rate": 0.0,
+      "win_rate_bounds": [
+        0.0,
+        0.0
+      ],
+      "mean_waves": 4,
+      "mean_alive_end": 0,
+      "give_attempts": 35,
+      "give_effective": 0,
+      "food_given": 0,
+      "live_decision_ticks": 946,
+      "mean_first_death_if_observed": 80.5
+    },
+    {
+      "replica": 1,
+      "family": "generalizacion",
+      "arm": "azar",
+      "planned": 4,
+      "valid": 4,
+      "wins": 0,
+      "win_rate": 0.0,
+      "win_rate_bounds": [
+        0.0,
+        0.0
+      ],
+      "mean_waves": 6.25,
+      "mean_alive_end": 0,
+      "give_attempts": 257,
+      "give_effective": 12,
+      "food_given": 12,
+      "live_decision_ticks": 2612,
+      "mean_first_death_if_observed": 118.5
+    },
+    {
+      "replica": 1,
+      "family": "generalizacion",
+      "arm": "g0",
+      "planned": 4,
+      "valid": 4,
+      "wins": 0,
+      "win_rate": 0.0,
+      "win_rate_bounds": [
+        0.0,
+        0.0
+      ],
+      "mean_waves": 4.75,
+      "mean_alive_end": 0,
+      "give_attempts": 145,
+      "give_effective": 1,
+      "food_given": 1,
+      "live_decision_ticks": 2200,
+      "mean_first_death_if_observed": 105.75
+    },
+    {
+      "replica": 1,
+      "family": "generalizacion",
+      "arm": "seleccionado",
+      "planned": 4,
+      "valid": 4,
+      "wins": 0,
+      "win_rate": 0.0,
+      "win_rate_bounds": [
+        0.0,
+        0.0
+      ],
+      "mean_waves": 4.75,
+      "mean_alive_end": 0,
+      "give_attempts": 145,
+      "give_effective": 1,
+      "food_given": 1,
+      "live_decision_ticks": 2200,
+      "mean_first_death_if_observed": 105.75
+    },
+    {
+      "replica": 1,
+      "family": "generalizacion",
+      "arm": "ablacion",
+      "planned": 4,
+      "valid": 4,
+      "wins": 0,
+      "win_rate": 0.0,
+      "win_rate_bounds": [
+        0.0,
+        0.0
+      ],
+      "mean_waves": 4.5,
+      "mean_alive_end": 0,
+      "give_attempts": 139,
+      "give_effective": 0,
+      "food_given": 0,
+      "live_decision_ticks": 2171,
+      "mean_first_death_if_observed": 105.75
+    },
+    {
+      "replica": 1,
+      "family": "generalizacion",
+      "arm": "reentrenado",
+      "planned": 4,
+      "valid": 4,
+      "wins": 0,
+      "win_rate": 0.0,
+      "win_rate_bounds": [
+        0.0,
+        0.0
+      ],
+      "mean_waves": 4.5,
+      "mean_alive_end": 0,
+      "give_attempts": 139,
+      "give_effective": 0,
+      "food_given": 0,
+      "live_decision_ticks": 2171,
+      "mean_first_death_if_observed": 105.75
+    },
+    {
+      "replica": 1,
+      "family": "total",
+      "arm": "azar",
+      "planned": 8,
+      "valid": 8,
+      "wins": 0,
+      "win_rate": 0.0,
+      "win_rate_bounds": [
+        0.0,
+        0.0
+      ],
+      "mean_waves": 6.125,
+      "mean_alive_end": 0,
+      "give_attempts": 525,
+      "give_effective": 26,
+      "food_given": 26,
+      "live_decision_ticks": 5382,
+      "mean_first_death_if_observed": 129.625
+    },
+    {
+      "replica": 1,
+      "family": "total",
+      "arm": "g0",
+      "planned": 8,
+      "valid": 8,
+      "wins": 0,
+      "win_rate": 0.0,
+      "win_rate_bounds": [
+        0.0,
+        0.0
+      ],
+      "mean_waves": 5.25,
+      "mean_alive_end": 0,
+      "give_attempts": 304,
+      "give_effective": 1,
+      "food_given": 1,
+      "live_decision_ticks": 4540,
+      "mean_first_death_if_observed": 98.5
+    },
+    {
+      "replica": 1,
+      "family": "total",
+      "arm": "seleccionado",
+      "planned": 8,
+      "valid": 8,
+      "wins": 0,
+      "win_rate": 0.0,
+      "win_rate_bounds": [
+        0.0,
+        0.0
+      ],
+      "mean_waves": 5.25,
+      "mean_alive_end": 0,
+      "give_attempts": 304,
+      "give_effective": 1,
+      "food_given": 1,
+      "live_decision_ticks": 4540,
+      "mean_first_death_if_observed": 98.5
+    },
+    {
+      "replica": 1,
+      "family": "total",
+      "arm": "ablacion",
+      "planned": 8,
+      "valid": 8,
+      "wins": 0,
+      "win_rate": 0.0,
+      "win_rate_bounds": [
+        0.0,
+        0.0
+      ],
+      "mean_waves": 5.125,
+      "mean_alive_end": 0,
+      "give_attempts": 298,
+      "give_effective": 0,
+      "food_given": 0,
+      "live_decision_ticks": 4511,
+      "mean_first_death_if_observed": 98.5
+    },
+    {
+      "replica": 1,
+      "family": "total",
+      "arm": "reentrenado",
+      "planned": 8,
+      "valid": 8,
+      "wins": 0,
+      "win_rate": 0.0,
+      "win_rate_bounds": [
+        0.0,
+        0.0
+      ],
+      "mean_waves": 5.125,
+      "mean_alive_end": 0,
+      "give_attempts": 298,
+      "give_effective": 0,
+      "food_given": 0,
+      "live_decision_ticks": 4511,
+      "mean_first_death_if_observed": 98.5
+    },
+    {
+      "replica": 2,
+      "family": "base",
+      "arm": "azar",
+      "planned": 4,
+      "valid": 4,
+      "wins": 0,
+      "win_rate": 0.0,
+      "win_rate_bounds": [
+        0.0,
+        0.0
+      ],
+      "mean_waves": 6,
+      "mean_alive_end": 0,
+      "give_attempts": 284,
+      "give_effective": 6,
+      "food_given": 6,
+      "live_decision_ticks": 2841,
+      "mean_first_death_if_observed": 136.5
+    },
+    {
+      "replica": 2,
+      "family": "base",
+      "arm": "g0",
+      "planned": 4,
+      "valid": 4,
+      "wins": 0,
+      "win_rate": 0.0,
+      "win_rate_bounds": [
+        0.0,
+        0.0
+      ],
+      "mean_waves": 5,
+      "mean_alive_end": 0,
+      "give_attempts": 79,
+      "give_effective": 0,
+      "food_given": 0,
+      "live_decision_ticks": 2244,
+      "mean_first_death_if_observed": 99.5
+    },
+    {
+      "replica": 2,
+      "family": "base",
+      "arm": "seleccionado",
+      "planned": 4,
+      "valid": 4,
+      "wins": 0,
+      "win_rate": 0.0,
+      "win_rate_bounds": [
+        0.0,
+        0.0
+      ],
+      "mean_waves": 5.25,
+      "mean_alive_end": 0,
+      "give_attempts": 63,
+      "give_effective": 0,
+      "food_given": 0,
+      "live_decision_ticks": 2106,
+      "mean_first_death_if_observed": 76.75
+    },
+    {
+      "replica": 2,
+      "family": "base",
+      "arm": "ablacion",
+      "planned": 4,
+      "valid": 4,
+      "wins": 0,
+      "win_rate": 0.0,
+      "win_rate_bounds": [
+        0.0,
+        0.0
+      ],
+      "mean_waves": 5.25,
+      "mean_alive_end": 0,
+      "give_attempts": 63,
+      "give_effective": 0,
+      "food_given": 0,
+      "live_decision_ticks": 2106,
+      "mean_first_death_if_observed": 76.75
+    },
+    {
+      "replica": 2,
+      "family": "base",
+      "arm": "reentrenado",
+      "planned": 4,
+      "valid": 4,
+      "wins": 0,
+      "win_rate": 0.0,
+      "win_rate_bounds": [
+        0.0,
+        0.0
+      ],
+      "mean_waves": 5,
+      "mean_alive_end": 0,
+      "give_attempts": 703,
+      "give_effective": 0,
+      "food_given": 0,
+      "live_decision_ticks": 2339,
+      "mean_first_death_if_observed": 121.25
+    },
+    {
+      "replica": 2,
+      "family": "sparse",
+      "arm": "azar",
+      "planned": 2,
+      "valid": 2,
+      "wins": 0,
+      "win_rate": 0.0,
+      "win_rate_bounds": [
+        0.0,
+        0.0
+      ],
+      "mean_waves": 5.5,
+      "mean_alive_end": 0,
+      "give_attempts": 135,
+      "give_effective": 8,
+      "food_given": 8,
+      "live_decision_ticks": 1291,
+      "mean_first_death_if_observed": 129
+    },
+    {
+      "replica": 2,
+      "family": "sparse",
+      "arm": "g0",
+      "planned": 2,
+      "valid": 2,
+      "wins": 0,
+      "win_rate": 0.0,
+      "win_rate_bounds": [
+        0.0,
+        0.0
+      ],
+      "mean_waves": 5,
+      "mean_alive_end": 0,
+      "give_attempts": 9,
+      "give_effective": 1,
+      "food_given": 1,
+      "live_decision_ticks": 1131,
+      "mean_first_death_if_observed": 97.5
+    },
+    {
+      "replica": 2,
+      "family": "sparse",
+      "arm": "seleccionado",
+      "planned": 2,
+      "valid": 2,
+      "wins": 0,
+      "win_rate": 0.0,
+      "win_rate_bounds": [
+        0.0,
+        0.0
+      ],
+      "mean_waves": 5,
+      "mean_alive_end": 0,
+      "give_attempts": 24,
+      "give_effective": 2,
+      "food_given": 2,
+      "live_decision_ticks": 1176,
+      "mean_first_death_if_observed": 115
+    },
+    {
+      "replica": 2,
+      "family": "sparse",
+      "arm": "ablacion",
+      "planned": 2,
+      "valid": 2,
+      "wins": 0,
+      "win_rate": 0.0,
+      "win_rate_bounds": [
+        0.0,
+        0.0
+      ],
+      "mean_waves": 5,
+      "mean_alive_end": 0,
+      "give_attempts": 29,
+      "give_effective": 0,
+      "food_given": 0,
+      "live_decision_ticks": 1227,
+      "mean_first_death_if_observed": 127.5
+    },
+    {
+      "replica": 2,
+      "family": "sparse",
+      "arm": "reentrenado",
+      "planned": 2,
+      "valid": 2,
+      "wins": 0,
+      "win_rate": 0.0,
+      "win_rate_bounds": [
+        0.0,
+        0.0
+      ],
+      "mean_waves": 5,
+      "mean_alive_end": 0,
+      "give_attempts": 340,
+      "give_effective": 0,
+      "food_given": 0,
+      "live_decision_ticks": 1221,
+      "mean_first_death_if_observed": 133.5
+    },
+    {
+      "replica": 2,
+      "family": "rush",
+      "arm": "azar",
+      "planned": 2,
+      "valid": 2,
+      "wins": 0,
+      "win_rate": 0.0,
+      "win_rate_bounds": [
+        0.0,
+        0.0
+      ],
+      "mean_waves": 5,
+      "mean_alive_end": 0,
+      "give_attempts": 104,
+      "give_effective": 2,
+      "food_given": 2,
+      "live_decision_ticks": 1122,
+      "mean_first_death_if_observed": 109
+    },
+    {
+      "replica": 2,
+      "family": "rush",
+      "arm": "g0",
+      "planned": 2,
+      "valid": 2,
+      "wins": 0,
+      "win_rate": 0.0,
+      "win_rate_bounds": [
+        0.0,
+        0.0
+      ],
+      "mean_waves": 4.5,
+      "mean_alive_end": 0,
+      "give_attempts": 9,
+      "give_effective": 2,
+      "food_given": 2,
+      "live_decision_ticks": 905,
+      "mean_first_death_if_observed": 67
+    },
+    {
+      "replica": 2,
+      "family": "rush",
+      "arm": "seleccionado",
+      "planned": 2,
+      "valid": 2,
+      "wins": 0,
+      "win_rate": 0.0,
+      "win_rate_bounds": [
+        0.0,
+        0.0
+      ],
+      "mean_waves": 3.5,
+      "mean_alive_end": 0,
+      "give_attempts": 23,
+      "give_effective": 0,
+      "food_given": 0,
+      "live_decision_ticks": 773,
+      "mean_first_death_if_observed": 54
+    },
+    {
+      "replica": 2,
+      "family": "rush",
+      "arm": "ablacion",
+      "planned": 2,
+      "valid": 2,
+      "wins": 0,
+      "win_rate": 0.0,
+      "win_rate_bounds": [
+        0.0,
+        0.0
+      ],
+      "mean_waves": 3.5,
+      "mean_alive_end": 0,
+      "give_attempts": 23,
+      "give_effective": 0,
+      "food_given": 0,
+      "live_decision_ticks": 773,
+      "mean_first_death_if_observed": 54
+    },
+    {
+      "replica": 2,
+      "family": "rush",
+      "arm": "reentrenado",
+      "planned": 2,
+      "valid": 2,
+      "wins": 0,
+      "win_rate": 0.0,
+      "win_rate_bounds": [
+        0.0,
+        0.0
+      ],
+      "mean_waves": 4,
+      "mean_alive_end": 0,
+      "give_attempts": 235,
+      "give_effective": 0,
+      "food_given": 0,
+      "live_decision_ticks": 972,
+      "mean_first_death_if_observed": 103.5
+    },
+    {
+      "replica": 2,
+      "family": "generalizacion",
+      "arm": "azar",
+      "planned": 4,
+      "valid": 4,
+      "wins": 0,
+      "win_rate": 0.0,
+      "win_rate_bounds": [
+        0.0,
+        0.0
+      ],
+      "mean_waves": 5.25,
+      "mean_alive_end": 0,
+      "give_attempts": 239,
+      "give_effective": 10,
+      "food_given": 10,
+      "live_decision_ticks": 2413,
+      "mean_first_death_if_observed": 119
+    },
+    {
+      "replica": 2,
+      "family": "generalizacion",
+      "arm": "g0",
+      "planned": 4,
+      "valid": 4,
+      "wins": 0,
+      "win_rate": 0.0,
+      "win_rate_bounds": [
+        0.0,
+        0.0
+      ],
+      "mean_waves": 4.75,
+      "mean_alive_end": 0,
+      "give_attempts": 18,
+      "give_effective": 3,
+      "food_given": 3,
+      "live_decision_ticks": 2036,
+      "mean_first_death_if_observed": 82.25
+    },
+    {
+      "replica": 2,
+      "family": "generalizacion",
+      "arm": "seleccionado",
+      "planned": 4,
+      "valid": 4,
+      "wins": 0,
+      "win_rate": 0.0,
+      "win_rate_bounds": [
+        0.0,
+        0.0
+      ],
+      "mean_waves": 4.25,
+      "mean_alive_end": 0,
+      "give_attempts": 47,
+      "give_effective": 2,
+      "food_given": 2,
+      "live_decision_ticks": 1949,
+      "mean_first_death_if_observed": 84.5
+    },
+    {
+      "replica": 2,
+      "family": "generalizacion",
+      "arm": "ablacion",
+      "planned": 4,
+      "valid": 4,
+      "wins": 0,
+      "win_rate": 0.0,
+      "win_rate_bounds": [
+        0.0,
+        0.0
+      ],
+      "mean_waves": 4.25,
+      "mean_alive_end": 0,
+      "give_attempts": 52,
+      "give_effective": 0,
+      "food_given": 0,
+      "live_decision_ticks": 2000,
+      "mean_first_death_if_observed": 90.75
+    },
+    {
+      "replica": 2,
+      "family": "generalizacion",
+      "arm": "reentrenado",
+      "planned": 4,
+      "valid": 4,
+      "wins": 0,
+      "win_rate": 0.0,
+      "win_rate_bounds": [
+        0.0,
+        0.0
+      ],
+      "mean_waves": 4.5,
+      "mean_alive_end": 0,
+      "give_attempts": 575,
+      "give_effective": 0,
+      "food_given": 0,
+      "live_decision_ticks": 2193,
+      "mean_first_death_if_observed": 118.5
+    },
+    {
+      "replica": 2,
+      "family": "total",
+      "arm": "azar",
+      "planned": 8,
+      "valid": 8,
+      "wins": 0,
+      "win_rate": 0.0,
+      "win_rate_bounds": [
+        0.0,
+        0.0
+      ],
+      "mean_waves": 5.625,
+      "mean_alive_end": 0,
+      "give_attempts": 523,
+      "give_effective": 16,
+      "food_given": 16,
+      "live_decision_ticks": 5254,
+      "mean_first_death_if_observed": 127.75
+    },
+    {
+      "replica": 2,
+      "family": "total",
+      "arm": "g0",
+      "planned": 8,
+      "valid": 8,
+      "wins": 0,
+      "win_rate": 0.0,
+      "win_rate_bounds": [
+        0.0,
+        0.0
+      ],
+      "mean_waves": 4.875,
+      "mean_alive_end": 0,
+      "give_attempts": 97,
+      "give_effective": 3,
+      "food_given": 3,
+      "live_decision_ticks": 4280,
+      "mean_first_death_if_observed": 90.875
+    },
+    {
+      "replica": 2,
+      "family": "total",
+      "arm": "seleccionado",
+      "planned": 8,
+      "valid": 8,
+      "wins": 0,
+      "win_rate": 0.0,
+      "win_rate_bounds": [
+        0.0,
+        0.0
+      ],
+      "mean_waves": 4.75,
+      "mean_alive_end": 0,
+      "give_attempts": 110,
+      "give_effective": 2,
+      "food_given": 2,
+      "live_decision_ticks": 4055,
+      "mean_first_death_if_observed": 80.625
+    },
+    {
+      "replica": 2,
+      "family": "total",
+      "arm": "ablacion",
+      "planned": 8,
+      "valid": 8,
+      "wins": 0,
+      "win_rate": 0.0,
+      "win_rate_bounds": [
+        0.0,
+        0.0
+      ],
+      "mean_waves": 4.75,
+      "mean_alive_end": 0,
+      "give_attempts": 115,
+      "give_effective": 0,
+      "food_given": 0,
+      "live_decision_ticks": 4106,
+      "mean_first_death_if_observed": 83.75
+    },
+    {
+      "replica": 2,
+      "family": "total",
+      "arm": "reentrenado",
+      "planned": 8,
+      "valid": 8,
+      "wins": 0,
+      "win_rate": 0.0,
+      "win_rate_bounds": [
+        0.0,
+        0.0
+      ],
+      "mean_waves": 4.75,
+      "mean_alive_end": 0,
+      "give_attempts": 1278,
+      "give_effective": 0,
+      "food_given": 0,
+      "live_decision_ticks": 4532,
+      "mean_first_death_if_observed": 119.875
+    }
+  ],
+  "contrasts": [
+    {
+      "replica": 1,
+      "family": "base",
+      "left": "seleccionado",
+      "right": "azar",
+      "planned_pairs": 4,
+      "valid_pairs": 4,
+      "mean_delta_waves": -0.25
+    },
+    {
+      "replica": 1,
+      "family": "base",
+      "left": "seleccionado",
+      "right": "g0",
+      "planned_pairs": 4,
+      "valid_pairs": 4,
+      "mean_delta_waves": 0
+    },
+    {
+      "replica": 1,
+      "family": "base",
+      "left": "seleccionado",
+      "right": "ablacion",
+      "planned_pairs": 4,
+      "valid_pairs": 4,
+      "mean_delta_waves": 0
+    },
+    {
+      "replica": 1,
+      "family": "base",
+      "left": "reentrenado",
+      "right": "ablacion",
+      "planned_pairs": 4,
+      "valid_pairs": 4,
+      "mean_delta_waves": 0
+    },
+    {
+      "replica": 1,
+      "family": "sparse",
+      "left": "seleccionado",
+      "right": "azar",
+      "planned_pairs": 2,
+      "valid_pairs": 2,
+      "mean_delta_waves": -1.5
+    },
+    {
+      "replica": 1,
+      "family": "sparse",
+      "left": "seleccionado",
+      "right": "g0",
+      "planned_pairs": 2,
+      "valid_pairs": 2,
+      "mean_delta_waves": 0
+    },
+    {
+      "replica": 1,
+      "family": "sparse",
+      "left": "seleccionado",
+      "right": "ablacion",
+      "planned_pairs": 2,
+      "valid_pairs": 2,
+      "mean_delta_waves": 0
+    },
+    {
+      "replica": 1,
+      "family": "sparse",
+      "left": "reentrenado",
+      "right": "ablacion",
+      "planned_pairs": 2,
+      "valid_pairs": 2,
+      "mean_delta_waves": 0
+    },
+    {
+      "replica": 1,
+      "family": "rush",
+      "left": "seleccionado",
+      "right": "azar",
+      "planned_pairs": 2,
+      "valid_pairs": 2,
+      "mean_delta_waves": -1.5
+    },
+    {
+      "replica": 1,
+      "family": "rush",
+      "left": "seleccionado",
+      "right": "g0",
+      "planned_pairs": 2,
+      "valid_pairs": 2,
+      "mean_delta_waves": 0
+    },
+    {
+      "replica": 1,
+      "family": "rush",
+      "left": "seleccionado",
+      "right": "ablacion",
+      "planned_pairs": 2,
+      "valid_pairs": 2,
+      "mean_delta_waves": 0.5
+    },
+    {
+      "replica": 1,
+      "family": "rush",
+      "left": "reentrenado",
+      "right": "ablacion",
+      "planned_pairs": 2,
+      "valid_pairs": 2,
+      "mean_delta_waves": 0
+    },
+    {
+      "replica": 1,
+      "family": "generalizacion",
+      "left": "seleccionado",
+      "right": "azar",
+      "planned_pairs": 4,
+      "valid_pairs": 4,
+      "mean_delta_waves": -1.5
+    },
+    {
+      "replica": 1,
+      "family": "generalizacion",
+      "left": "seleccionado",
+      "right": "g0",
+      "planned_pairs": 4,
+      "valid_pairs": 4,
+      "mean_delta_waves": 0
+    },
+    {
+      "replica": 1,
+      "family": "generalizacion",
+      "left": "seleccionado",
+      "right": "ablacion",
+      "planned_pairs": 4,
+      "valid_pairs": 4,
+      "mean_delta_waves": 0.25
+    },
+    {
+      "replica": 1,
+      "family": "generalizacion",
+      "left": "reentrenado",
+      "right": "ablacion",
+      "planned_pairs": 4,
+      "valid_pairs": 4,
+      "mean_delta_waves": 0
+    },
+    {
+      "replica": 1,
+      "family": "total",
+      "left": "seleccionado",
+      "right": "azar",
+      "planned_pairs": 8,
+      "valid_pairs": 8,
+      "mean_delta_waves": -0.875
+    },
+    {
+      "replica": 1,
+      "family": "total",
+      "left": "seleccionado",
+      "right": "g0",
+      "planned_pairs": 8,
+      "valid_pairs": 8,
+      "mean_delta_waves": 0
+    },
+    {
+      "replica": 1,
+      "family": "total",
+      "left": "seleccionado",
+      "right": "ablacion",
+      "planned_pairs": 8,
+      "valid_pairs": 8,
+      "mean_delta_waves": 0.125
+    },
+    {
+      "replica": 1,
+      "family": "total",
+      "left": "reentrenado",
+      "right": "ablacion",
+      "planned_pairs": 8,
+      "valid_pairs": 8,
+      "mean_delta_waves": 0
+    },
+    {
+      "replica": 2,
+      "family": "base",
+      "left": "seleccionado",
+      "right": "azar",
+      "planned_pairs": 4,
+      "valid_pairs": 4,
+      "mean_delta_waves": -0.75
+    },
+    {
+      "replica": 2,
+      "family": "base",
+      "left": "seleccionado",
+      "right": "g0",
+      "planned_pairs": 4,
+      "valid_pairs": 4,
+      "mean_delta_waves": 0.25
+    },
+    {
+      "replica": 2,
+      "family": "base",
+      "left": "seleccionado",
+      "right": "ablacion",
+      "planned_pairs": 4,
+      "valid_pairs": 4,
+      "mean_delta_waves": 0
+    },
+    {
+      "replica": 2,
+      "family": "base",
+      "left": "reentrenado",
+      "right": "ablacion",
+      "planned_pairs": 4,
+      "valid_pairs": 4,
+      "mean_delta_waves": -0.25
+    },
+    {
+      "replica": 2,
+      "family": "sparse",
+      "left": "seleccionado",
+      "right": "azar",
+      "planned_pairs": 2,
+      "valid_pairs": 2,
+      "mean_delta_waves": -0.5
+    },
+    {
+      "replica": 2,
+      "family": "sparse",
+      "left": "seleccionado",
+      "right": "g0",
+      "planned_pairs": 2,
+      "valid_pairs": 2,
+      "mean_delta_waves": 0
+    },
+    {
+      "replica": 2,
+      "family": "sparse",
+      "left": "seleccionado",
+      "right": "ablacion",
+      "planned_pairs": 2,
+      "valid_pairs": 2,
+      "mean_delta_waves": 0
+    },
+    {
+      "replica": 2,
+      "family": "sparse",
+      "left": "reentrenado",
+      "right": "ablacion",
+      "planned_pairs": 2,
+      "valid_pairs": 2,
+      "mean_delta_waves": 0
+    },
+    {
+      "replica": 2,
+      "family": "rush",
+      "left": "seleccionado",
+      "right": "azar",
+      "planned_pairs": 2,
+      "valid_pairs": 2,
+      "mean_delta_waves": -1.5
+    },
+    {
+      "replica": 2,
+      "family": "rush",
+      "left": "seleccionado",
+      "right": "g0",
+      "planned_pairs": 2,
+      "valid_pairs": 2,
+      "mean_delta_waves": -1
+    },
+    {
+      "replica": 2,
+      "family": "rush",
+      "left": "seleccionado",
+      "right": "ablacion",
+      "planned_pairs": 2,
+      "valid_pairs": 2,
+      "mean_delta_waves": 0
+    },
+    {
+      "replica": 2,
+      "family": "rush",
+      "left": "reentrenado",
+      "right": "ablacion",
+      "planned_pairs": 2,
+      "valid_pairs": 2,
+      "mean_delta_waves": 0.5
+    },
+    {
+      "replica": 2,
+      "family": "generalizacion",
+      "left": "seleccionado",
+      "right": "azar",
+      "planned_pairs": 4,
+      "valid_pairs": 4,
+      "mean_delta_waves": -1
+    },
+    {
+      "replica": 2,
+      "family": "generalizacion",
+      "left": "seleccionado",
+      "right": "g0",
+      "planned_pairs": 4,
+      "valid_pairs": 4,
+      "mean_delta_waves": -0.5
+    },
+    {
+      "replica": 2,
+      "family": "generalizacion",
+      "left": "seleccionado",
+      "right": "ablacion",
+      "planned_pairs": 4,
+      "valid_pairs": 4,
+      "mean_delta_waves": 0
+    },
+    {
+      "replica": 2,
+      "family": "generalizacion",
+      "left": "reentrenado",
+      "right": "ablacion",
+      "planned_pairs": 4,
+      "valid_pairs": 4,
+      "mean_delta_waves": 0.25
+    },
+    {
+      "replica": 2,
+      "family": "total",
+      "left": "seleccionado",
+      "right": "azar",
+      "planned_pairs": 8,
+      "valid_pairs": 8,
+      "mean_delta_waves": -0.875
+    },
+    {
+      "replica": 2,
+      "family": "total",
+      "left": "seleccionado",
+      "right": "g0",
+      "planned_pairs": 8,
+      "valid_pairs": 8,
+      "mean_delta_waves": -0.125
+    },
+    {
+      "replica": 2,
+      "family": "total",
+      "left": "seleccionado",
+      "right": "ablacion",
+      "planned_pairs": 8,
+      "valid_pairs": 8,
+      "mean_delta_waves": 0
+    },
+    {
+      "replica": 2,
+      "family": "total",
+      "left": "reentrenado",
+      "right": "ablacion",
+      "planned_pairs": 8,
+      "valid_pairs": 8,
+      "mean_delta_waves": 0
+    }
+  ],
+  "planned": 80,
+  "valid": 80,
+  "replays": 15,
+  "cpu_seconds": 5.359375,
+  "wall_seconds": 5.422000000020489,
+  "terminal_reasons": {
+    "extinction": 80
+  },
+  "trace_sha256": {
+    "r1-ablacion-base-0.json.gz": "e22a5247b3ae0a5243473cfcc4f853d5092d49aff4b8aabb3a3e77298685cd86",
+    "r1-ablacion-rush-0.json.gz": "10305c3396d3419068b9779c497682ec186d255ba54df4d093c93863d8904058",
+    "r1-ablacion-sparse-0.json.gz": "dbd79451b877253444e4e10343388dfbe9be61b3ae4d15ddfdb978c684748cc4",
+    "r1-azar-base-0.json.gz": "db1e3250dbb9767fe9fd930479b71f6bd49a4c4a0e54075ec0f7fd8881b55ef2",
+    "r1-azar-rush-0.json.gz": "19fc9dbe33cd7a380414cd80ca23c72131890f5a6b4db87de19f2b6627483686",
+    "r1-azar-sparse-0.json.gz": "91bdeff03e9f2bafe722ca8f971182f9e5b9dabc8ccaa1af9a8430fad93563f3",
+    "r1-g0-base-0.json.gz": "7c85fef8b74003cde7e937460fdeaa9ef0e4aa64beeb83fa0070ad91356d65b6",
+    "r1-g0-rush-0.json.gz": "ecc0b24979e05c3999ff2a732dc960f57659e54bc5d5db92aa4fb11eb5e3b2eb",
+    "r1-g0-sparse-0.json.gz": "e4b7b19287cc297be2b5761581db1b9d0caa5f4d9688be7a231e755cf4502908",
+    "r1-reentrenado-base-0.json.gz": "30327cbf6bd8a605c9b6a74d4124a901103f08563525804dfe3ae550d9041cd5",
+    "r1-reentrenado-rush-0.json.gz": "f5cbd65810c4fb36639e9fa1661b0200a7edcbdcaea9b630afbdec49cec08ba9",
+    "r1-reentrenado-sparse-0.json.gz": "fd24e21eb8a03f58d12564996386ac75970c34e7e8e46548eeba32ca55ed1ab6",
+    "r1-seleccionado-base-0.json.gz": "b8291f5ed8cff436cb488cb5ecdc4cd8763b9045bbc2b13570cc48440ec3cbe7",
+    "r1-seleccionado-rush-0.json.gz": "db66b6836b81f2f387ee2a52ba238dd65a7375a99c1eeaee4bdf596eae093174",
+    "r1-seleccionado-sparse-0.json.gz": "4f915c9714856885910dba57e02728bf8df8d240a9a6e0e13575963016f09041"
+  },
+  "episodes_sha256": "ff711b82b55d8e9de5d9921eeea39213aa23422b16dd0eaf3f184170f8dbf587"
+}

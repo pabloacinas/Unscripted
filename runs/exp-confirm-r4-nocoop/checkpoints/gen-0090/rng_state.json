@@ -1,0 +1,14 @@
+{
+  "rng_version": 2,
+  "evolution_seed": 20260204,
+  "schedule_cursor": 90,
+  "bit_generator_state": {
+    "bit_generator": "PCG64",
+    "state": {
+      "state": 276380196124844914149547933507533541201,
+      "inc": 27454357155239098222903725908585998687
+    },
+    "has_uint32": 0,
+    "uinteger": 1697943426
+  }
+}

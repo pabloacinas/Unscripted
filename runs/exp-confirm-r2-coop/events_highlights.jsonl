@@ -1,0 +1,5 @@
+{"kind": "record", "generation": 0, "message": "Nuevo récord en validación: 8 oleadas completadas (media 6.50).", "episodeId": "gen-0000", "timestamp": "2026-12-26T13:38:03Z", "wavesBest": 8, "wavesMean": 6.5}
+{"kind": "first_coop", "generation": 0, "message": "Primera transferencia efectiva de alimento en validación (13 entregas, 8 ante necesidad).", "episodeId": "gen-0000", "timestamp": "2026-12-26T13:38:03Z", "effective": 13, "needful": 8}
+{"kind": "record", "generation": 4, "message": "Nuevo récord en validación: 9 oleadas completadas (media 7.17).", "episodeId": "gen-0004", "timestamp": "2026-12-26T13:38:10Z", "wavesBest": 9, "wavesMean": 7.1667}
+{"kind": "record", "generation": 7, "message": "Nuevo récord en validación: 10 oleadas completadas (media 8.17).", "episodeId": "gen-0007", "timestamp": "2026-12-26T13:38:16Z", "wavesBest": 10, "wavesMean": 8.1667}
+{"kind": "first_victory", "generation": 42, "message": "Primera victoria completa en validación (1/12 episodios con los 4 protagonistas vivos).", "episodeId": "gen-0042", "timestamp": "2026-12-26T13:39:38Z", "wins": 1}

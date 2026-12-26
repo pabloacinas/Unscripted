@@ -1,0 +1,15 @@
+{
+  "utc": "2026-12-25T22:53:02.864927+00:00",
+  "freeze_sha256": "eb04f05991d3cec095096439c240ef8b03f9358bd19f494603d3eadd8862d4af",
+  "compromiso_sha256": "72b2a80bf5146d3f1dc389b72a7af8a3a860b2f39c5b79d631153b9fa90acccb",
+  "holdout_sha256": "6ec0457f856ba570a351549946e1f8ff8a225dbfe03d379cae894183b9c250bc",
+  "auditoria_sha256": "f99851154ab7b0173dbd3a7359b6b0aec9726f6cfc776f8eef56ddb6ab7494c9",
+  "scripts_sha256": {
+    "evaluate_pilot.py": "5ff68df6b84f9f0cd53c5da66dd66f1e6f205606f499d5fb96e4e5aa4818fef2",
+    "audit_pilot.py": "a96773c8d7e8ebd233a094d3a5e16c7128d804eeb7e81757e6e7a7c6e01914c4",
+    "pilot_analysis.py": "afe0ab3742c2aee31f48a340b0de6caa08ad784ab2c09c8200db7e8b7760ef5d"
+  },
+  "python": "3.11.5",
+  "numpy": "1.26.0",
+  "mundo": "v1"
+}

@@ -1,0 +1,104 @@
+/* === LABORATORIO CIENTÍFICO, RED NEURONAL Y COMPARADOR SINCRONIZADO === */
+.subtabs { display: flex; gap: 0.45rem; flex-wrap: wrap; margin-bottom: 1.1rem; }
+
+.charts-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(420px, 1fr));
+  gap: 1rem;
+}
+.chart-card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+  padding: 0.9rem 1rem;
+  display: grid;
+  gap: 0.45rem;
+}
+.chart-card-head { display: flex; justify-content: space-between; align-items: baseline; gap: 0.5rem; }
+.chart-card h3 { font-size: 0.95rem; }
+.chart-explain { font-size: 0.78rem; color: var(--text-muted); line-height: 1.35; }
+.chart-wrap { position: relative; width: 100%; height: 220px; }
+.chart-wrap canvas { width: 100%; height: 100%; display: block; background: var(--bg-deep); border: 1px solid var(--border); border-radius: var(--radius-sm); }
+.chart-tooltip {
+  position: absolute;
+  pointer-events: none;
+  background: rgba(12, 16, 15, 0.95);
+  border: 1px solid var(--accent);
+  border-radius: var(--radius-sm);
+  padding: 0.38rem 0.55rem;
+  font: 0.75rem/1.35 var(--font-mono);
+  color: var(--text);
+  z-index: 20;
+  white-space: nowrap;
+  box-shadow: var(--shadow);
+}
+.chart-legend { display: flex; gap: 0.75rem; flex-wrap: wrap; font-size: 0.75rem; color: var(--text-muted); }
+.legend-dot { display: inline-block; width: 9px; height: 9px; border-radius: 2px; margin-right: 0.3rem; vertical-align: middle; }
+
+.matrix-grid {
+  display: grid;
+  grid-template-columns: 70px repeat(4, 1fr);
+  gap: 4px;
+  font-size: 0.8rem;
+}
+.matrix-cell {
+  padding: 0.45rem;
+  text-align: center;
+  border-radius: 3px;
+  background: var(--bg-deep);
+  border: 1px solid var(--border);
+  font-family: var(--font-mono);
+}
+.matrix-head { background: transparent; border-color: transparent; font-weight: 700; color: var(--text-muted); }
+
+/* === VISUALIZADOR NEURONAL === */
+.neural-controls { display: flex; gap: 0.65rem; flex-wrap: wrap; align-items: end; margin-bottom: 1rem; }
+.neural-controls label { min-width: 150px; }
+.neural-layout { display: grid; grid-template-columns: minmax(0, 1.5fr) minmax(280px, 1fr); gap: 1rem; align-items: start; }
+#neural-canvas { width: 100%; height: 460px; display: block; background: var(--bg-deep); border: 1px solid var(--border); border-radius: var(--radius-md); }
+.logit-row {
+  display: grid;
+  grid-template-columns: 115px 1fr 62px 58px;
+  gap: 0.45rem;
+  align-items: center;
+  font-size: 0.78rem;
+  padding: 0.25rem 0;
+}
+.logit-bar-bg { height: 10px; background: var(--bg-deep); border: 1px solid var(--border); border-radius: 3px; overflow: hidden; }
+.logit-bar-fill { height: 100%; background: var(--accent); }
+.logit-row.chosen { color: var(--accent-strong); font-weight: 700; }
+
+/* === COMPARADOR SINCRONIZADO === */
+.sync-bar { display: flex; gap: 0.6rem; flex-wrap: wrap; align-items: end; margin-bottom: 0.9rem; }
+.sync-arenas { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0.9rem; }
+.sync-panel { background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius-md); padding: 0.7rem; display: grid; gap: 0.55rem; }
+.sync-canvas-wrap { height: 340px; background: #090d0c; border: 1px solid var(--border); border-radius: var(--radius-sm); overflow: hidden; }
+.sync-canvas-wrap canvas { width: 100%; height: 100%; display: block; }
+
+/* === INFORMES === */
+.report-body {
+  background: var(--bg-deep);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+  padding: 1.3rem 1.5rem;
+  line-height: 1.65;
+}
+.report-body h1, .report-body h2, .report-body h3 { margin-top: 1.2rem; margin-bottom: 0.45rem; color: var(--text); }
+.report-body h1:first-child { margin-top: 0; }
+.report-body p, .report-body li { color: #c7d1ca; }
+.report-body code { background: var(--surface-2); padding: 0.1rem 0.35rem; border-radius: 3px; font-family: var(--font-mono); font-size: 0.85em; }
+.report-body table { width: 100%; border-collapse: collapse; margin: 0.8rem 0; }
+.report-body th, .report-body td { border: 1px solid var(--border); padding: 0.4rem 0.6rem; }
+.report-body blockquote {
+  margin: 0.9rem 0;
+  padding: 0.65rem 0.9rem;
+  border-left: 3px solid var(--accent);
+  background: var(--surface);
+  color: var(--text-muted);
+  border-radius: 0 var(--radius-sm) var(--radius-sm) 0;
+}
+
+@media (max-width: 960px) {
+  .charts-grid { grid-template-columns: 1fr; }
+  .neural-layout, .sync-arenas { grid-template-columns: 1fr; }
+}

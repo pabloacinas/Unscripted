@@ -1,0 +1,399 @@
+{
+  "generation": 10,
+  "generations_planned": 100,
+  "g0_diversity_l2": 24.267475715521872,
+  "steps_cumulative": 453151,
+  "cpu_seconds_cumulative": 92.890625,
+  "wall_seconds_cumulative": 19.798,
+  "best_waves_ever": 9,
+  "victories_ever": 0,
+  "record_waves": 9,
+  "first_coop_recorded": true,
+  "first_victory_recorded": false,
+  "stopped_highlight_recorded": false,
+  "best_historical_gen": 5,
+  "best_historical_key": [
+    0.0,
+    7.75,
+    0.0,
+    0.6439966541164953,
+    -5.0
+  ],
+  "random_baseline": {
+    "wavesMean": 6.0833,
+    "winRate": 0.0,
+    "survivorsMean": 0.0,
+    "durationMean": 207.83,
+    "fitnessMean": 0.5415,
+    "invalidRate": 0.3389
+  },
+  "lineage": [
+    {
+      "slot": 0,
+      "origin": "elite",
+      "parents": [
+        3
+      ]
+    },
+    {
+      "slot": 1,
+      "origin": "elite",
+      "parents": [
+        41
+      ]
+    },
+    {
+      "slot": 2,
+      "origin": "elite",
+      "parents": [
+        11
+      ]
+    },
+    {
+      "slot": 3,
+      "origin": "elite",
+      "parents": [
+        21
+      ]
+    },
+    {
+      "slot": 4,
+      "origin": "modular_crossover_team",
+      "parents": [
+        7,
+        44
+      ]
+    },
+    {
+      "slot": 5,
+      "origin": "modular_crossover_focused",
+      "parents": [
+        5,
+        3
+      ]
+    },
+    {
+      "slot": 6,
+      "origin": "modular_crossover_focused",
+      "parents": [
+        8,
+        35
+      ]
+    },
+    {
+      "slot": 7,
+      "origin": "blx_crossover_team",
+      "parents": [
+        29,
+        41
+      ]
+    },
+    {
+      "slot": 8,
+      "origin": "blx_crossover_focused",
+      "parents": [
+        21,
+        40
+      ]
+    },
+    {
+      "slot": 9,
+      "origin": "modular_crossover_team",
+      "parents": [
+        35,
+        3
+      ]
+    },
+    {
+      "slot": 10,
+      "origin": "modular_crossover_team",
+      "parents": [
+        2,
+        39
+      ]
+    },
+    {
+      "slot": 11,
+      "origin": "modular_crossover_team",
+      "parents": [
+        20,
+        11
+      ]
+    },
+    {
+      "slot": 12,
+      "origin": "clone_mutated_focused",
+      "parents": [
+        7
+      ]
+    },
+    {
+      "slot": 13,
+      "origin": "modular_crossover_focused",
+      "parents": [
+        0,
+        2
+      ]
+    },
+    {
+      "slot": 14,
+      "origin": "modular_crossover_team",
+      "parents": [
+        9,
+        0
+      ]
+    },
+    {
+      "slot": 15,
+      "origin": "modular_crossover_focused",
+      "parents": [
+        9,
+        12
+      ]
+    },
+    {
+      "slot": 16,
+      "origin": "modular_crossover_focused",
+      "parents": [
+        26,
+        21
+      ]
+    },
+    {
+      "slot": 17,
+      "origin": "modular_crossover_focused",
+      "parents": [
+        0,
+        10
+      ]
+    },
+    {
+      "slot": 18,
+      "origin": "modular_crossover_focused",
+      "parents": [
+        8,
+        11
+      ]
+    },
+    {
+      "slot": 19,
+      "origin": "modular_crossover_focused",
+      "parents": [
+        11,
+        35
+      ]
+    },
+    {
+      "slot": 20,
+      "origin": "blx_crossover_focused",
+      "parents": [
+        40,
+        23
+      ]
+    },
+    {
+      "slot": 21,
+      "origin": "blx_crossover_team",
+      "parents": [
+        4,
+        36
+      ]
+    },
+    {
+      "slot": 22,
+      "origin": "clone_mutated_team",
+      "parents": [
+        12
+      ]
+    },
+    {
+      "slot": 23,
+      "origin": "clone_mutated_focused",
+      "parents": [
+        0
+      ]
+    },
+    {
+      "slot": 24,
+      "origin": "modular_crossover_focused",
+      "parents": [
+        23,
+        21
+      ]
+    },
+    {
+      "slot": 25,
+      "origin": "modular_crossover_team",
+      "parents": [
+        39,
+        11
+      ]
+    },
+    {
+      "slot": 26,
+      "origin": "clone_mutated_focused",
+      "parents": [
+        23
+      ]
+    },
+    {
+      "slot": 27,
+      "origin": "modular_crossover_focused",
+      "parents": [
+        41,
+        9
+      ]
+    },
+    {
+      "slot": 28,
+      "origin": "clone_mutated_focused",
+      "parents": [
+        41
+      ]
+    },
+    {
+      "slot": 29,
+      "origin": "modular_crossover_team",
+      "parents": [
+        3,
+        6
+      ]
+    },
+    {
+      "slot": 30,
+      "origin": "modular_crossover_focused",
+      "parents": [
+        41,
+        6
+      ]
+    },
+    {
+      "slot": 31,
+      "origin": "blx_crossover_focused",
+      "parents": [
+        15,
+        23
+      ]
+    },
+    {
+      "slot": 32,
+      "origin": "modular_crossover_focused",
+      "parents": [
+        7,
+        3
+      ]
+    },
+    {
+      "slot": 33,
+      "origin": "modular_crossover_focused",
+      "parents": [
+        7,
+        9
+      ]
+    },
+    {
+      "slot": 34,
+      "origin": "clone_mutated_team",
+      "parents": [
+        8
+      ]
+    },
+    {
+      "slot": 35,
+      "origin": "clone_mutated_focused",
+      "parents": [
+        2
+      ]
+    },
+    {
+      "slot": 36,
+      "origin": "modular_crossover_team",
+      "parents": [
+        45,
+        44
+      ]
+    },
+    {
+      "slot": 37,
+      "origin": "modular_crossover_focused",
+      "parents": [
+        43,
+        15
+      ]
+    },
+    {
+      "slot": 38,
+      "origin": "modular_crossover_team",
+      "parents": [
+        35,
+        20
+      ]
+    },
+    {
+      "slot": 39,
+      "origin": "modular_crossover_team",
+      "parents": [
+        9,
+        15
+      ]
+    },
+    {
+      "slot": 40,
+      "origin": "clone_mutated_team",
+      "parents": [
+        23
+      ]
+    },
+    {
+      "slot": 41,
+      "origin": "clone_mutated_focused",
+      "parents": [
+        40
+      ]
+    },
+    {
+      "slot": 42,
+      "origin": "blx_crossover_focused",
+      "parents": [
+        12,
+        8
+      ]
+    },
+    {
+      "slot": 43,
+      "origin": "modular_crossover_focused",
+      "parents": [
+        7,
+        42
+      ]
+    },
+    {
+      "slot": 44,
+      "origin": "modular_crossover_focused",
+      "parents": [
+        3,
+        41
+      ]
+    },
+    {
+      "slot": 45,
+      "origin": "clone_mutated_team",
+      "parents": [
+        30
+      ]
+    },
+    {
+      "slot": 46,
+      "origin": "immigrant",
+      "parents": []
+    },
+    {
+      "slot": 47,
+      "origin": "immigrant",
+      "parents": []
+    }
+  ],
+  "trainer_state": "running",
+  "stop_reason": null,
+  "saved_at": "2026-12-26T13:46:39Z"
+}

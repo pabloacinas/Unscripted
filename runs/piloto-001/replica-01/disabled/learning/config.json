@@ -1,0 +1,195 @@
+{
+  "schema_version": 1,
+  "train_config": {
+    "evolution_seed": 2182153920,
+    "population_size": 8,
+    "elites": 2,
+    "tournament_size": 3,
+    "mutation_probability": 0.1,
+    "mutation_deviation": 0.1,
+    "max_generations": 4,
+    "max_steps": 50000,
+    "max_cpu_seconds": 120,
+    "max_wall_seconds": 180
+  },
+  "world_revision": "v1",
+  "obs_names": [
+    "hp",
+    "energy",
+    "hunger",
+    "food",
+    "attack_phase",
+    "wave",
+    "phase_remaining",
+    "blocked_n",
+    "blocked_e",
+    "blocked_s",
+    "blocked_w",
+    "food_present",
+    "food_dx",
+    "food_dy",
+    "enemy_present",
+    "enemy_dx",
+    "enemy_dy",
+    "enemy_hp",
+    "ally0_present",
+    "ally0_dx",
+    "ally0_dy",
+    "ally0_hp",
+    "ally0_hunger",
+    "ally0_food",
+    "ally1_present",
+    "ally1_dx",
+    "ally1_dy",
+    "ally1_hp",
+    "ally1_hunger",
+    "ally1_food",
+    "ally2_present",
+    "ally2_dx",
+    "ally2_dy",
+    "ally2_hp",
+    "ally2_hunger",
+    "ally2_food"
+  ],
+  "action_names": [
+    "wait",
+    "move_n",
+    "move_e",
+    "move_s",
+    "move_w",
+    "gather_food",
+    "eat",
+    "rest",
+    "melee",
+    "give_food"
+  ],
+  "hidden_sizes": [
+    32,
+    16
+  ],
+  "evolution_rng": {
+    "generator": "PCG64",
+    "seed_sequence": "SeedSequence",
+    "version": 1,
+    "spawn_key": [
+      "version",
+      "purpose",
+      "generation",
+      "candidate",
+      "agent_if_applicable"
+    ],
+    "purpose": {
+      "initialization": 0,
+      "tournament": 1,
+      "mutation": 2
+    }
+  },
+  "training": {
+    "0": [
+      {
+        "scenario_id": "base",
+        "seed": 3310682161,
+        "cooperation": false,
+        "max_steps": 300
+      },
+      {
+        "scenario_id": "base",
+        "seed": 3053624659,
+        "cooperation": false,
+        "max_steps": 300
+      }
+    ],
+    "1": [
+      {
+        "scenario_id": "base",
+        "seed": 3893320797,
+        "cooperation": false,
+        "max_steps": 300
+      },
+      {
+        "scenario_id": "base",
+        "seed": 898367189,
+        "cooperation": false,
+        "max_steps": 300
+      }
+    ],
+    "2": [
+      {
+        "scenario_id": "base",
+        "seed": 3199082880,
+        "cooperation": false,
+        "max_steps": 300
+      },
+      {
+        "scenario_id": "base",
+        "seed": 205763006,
+        "cooperation": false,
+        "max_steps": 300
+      }
+    ],
+    "3": [
+      {
+        "scenario_id": "base",
+        "seed": 1110002439,
+        "cooperation": false,
+        "max_steps": 300
+      },
+      {
+        "scenario_id": "base",
+        "seed": 1805175443,
+        "cooperation": false,
+        "max_steps": 300
+      }
+    ]
+  },
+  "validation": [
+    {
+      "scenario_id": "base",
+      "seed": 2972324245,
+      "cooperation": false,
+      "max_steps": 300
+    },
+    {
+      "scenario_id": "base",
+      "seed": 2049271681,
+      "cooperation": false,
+      "max_steps": 300
+    },
+    {
+      "scenario_id": "base",
+      "seed": 2130926141,
+      "cooperation": false,
+      "max_steps": 300
+    },
+    {
+      "scenario_id": "base",
+      "seed": 1976633247,
+      "cooperation": false,
+      "max_steps": 300
+    }
+  ],
+  "environment": {
+    "python": "3.11.5",
+    "numpy": "1.26.0",
+    "platform": "Windows-10-10.0.26300-SP0",
+    "machine": "AMD64",
+    "processor": "Intel64 Family 6 Model 165 Stepping 2, GenuineIntel",
+    "thread_environment": {
+      "OMP_NUM_THREADS": "1",
+      "OPENBLAS_NUM_THREADS": "1",
+      "MKL_NUM_THREADS": "1",
+      "BLIS_NUM_THREADS": "1",
+      "VECLIB_MAXIMUM_THREADS": "1"
+    },
+    "numpy_configuration": "Build Dependencies:\n  blas:\n    detection method: pkgconfig\n    found: true\n    include directory: /c/opt/64/include\n    lib directory: /c/opt/64/lib\n    name: openblas64\n    openblas configuration: USE_64BITINT=1 DYNAMIC_ARCH=1 DYNAMIC_OLDER= NO_CBLAS=\n      NO_LAPACK= NO_LAPACKE= NO_AFFINITY=1 USE_OPENMP= SKYLAKEX MAX_THREADS=2\n    pc file directory: C:/opt/64/lib/pkgconfig\n    version: 0.3.23.dev\n  lapack:\n    detection method: pkgconfig\n    found: true\n    include directory: /c/opt/64/include\n    lib directory: /c/opt/64/lib\n    name: openblas64\n    openblas configuration: USE_64BITINT=1 DYNAMIC_ARCH=1 DYNAMIC_OLDER= NO_CBLAS=\n      NO_LAPACK= NO_LAPACKE= NO_AFFINITY=1 USE_OPENMP= SKYLAKEX MAX_THREADS=2\n    pc file directory: C:/opt/64/lib/pkgconfig\n    version: 0.3.23.dev\nCompilers:\n  c:\n    commands: cl\n    linker: link\n    name: msvc\n    version: 19.29.30152\n  c++:\n    commands: cl\n    linker: link\n    name: msvc\n    version: 19.29.30152\n  cython:\n    commands: cython\n    linker: cython\n    name: cython\n    version: 3.0.2\nMachine Information:\n  build:\n    cpu: x86_64\n    endian: little\n    family: x86_64\n    system: windows\n  host:\n    cpu: x86_64\n    endian: little\n    family: x86_64\n    system: windows\nPython Information:\n  path: C:\\Users\\runneradmin\\AppData\\Local\\Temp\\cibw-run-1xawrzqm\\cp311-win_amd64\\build\\venv\\Scripts\\python.exe\n  version: '3.11'\nSIMD Extensions:\n  baseline:\n  - SSE\n  - SSE2\n  - SSE3\n  found:\n  - SSSE3\n  - SSE41\n  - POPCNT\n  - SSE42\n  - AVX\n  - F16C\n  - FMA3\n  - AVX2\n  not found:\n  - AVX512F\n  - AVX512CD\n  - AVX512_SKX\n  - AVX512_CLX\n  - AVX512_CNL\n  - AVX512_ICL\n\n",
+    "source_sha256": {
+      "world/__init__.py": "7917088689cd6c869395c9c879c6410e9257c7ded3858eadb30ac1fcee2c09a2",
+      "learning/__init__.py": "7ccbfba86d095d5bcb13c30aeca96e9feb055f17a107e51eb871436506ea3e04",
+      "learning/__main__.py": "7d0ac68eabefa87ef2217be90d5dbe81f00592f8cfab2319771db04a573a7ab5",
+      "learning/artifacts.py": "50229b6fce5eaf56124979dbe4c893716cc761521a1abd990476af9e1815b43d",
+      "learning/evaluation.py": "5ac4c13095881eaaee4ad9a539de87df9e4df16c709776a21370c449b67660f3",
+      "learning/policy.py": "831f298c76bf7313812ed339b1e237d35903f946308f079e2b77b9c80ae5b221",
+      "learning/training.py": "028492dbca8ae6468fb4717079d58a8e1d9117b921004956b7960180363be8cc"
+    }
+  }
+}

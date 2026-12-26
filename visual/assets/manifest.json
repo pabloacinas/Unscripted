@@ -1,0 +1,96 @@
+{
+  "schemaVersion": 1,
+  "tileSize": 32,
+  "origin": "100% local procedural pixel art (visual/tools/build_assets.py)",
+  "license": "Project-owned original assets (see visual/assets/LICENSES.md)",
+  "sheets": {
+    "survivors": {
+      "url": "/assets/sprites/survivors.png",
+      "width": 352,
+      "height": 128,
+      "tileSize": 32,
+      "rows": [
+        "alpha",
+        "beta",
+        "gamma",
+        "delta"
+      ],
+      "frames": [
+        "idle",
+        "walk_s0",
+        "walk_s1",
+        "walk_n",
+        "walk_e",
+        "gather",
+        "eat",
+        "rest",
+        "melee",
+        "give",
+        "fallen"
+      ]
+    },
+    "enemies": {
+      "url": "/assets/sprites/enemies.png",
+      "width": 128,
+      "height": 64,
+      "tileSize": 32,
+      "cols": 4,
+      "rows": 2
+    },
+    "resources": {
+      "url": "/assets/sprites/resources.png",
+      "width": 96,
+      "height": 32,
+      "tileSize": 32,
+      "states": [
+        3,
+        2,
+        1
+      ]
+    },
+    "terrain": {
+      "url": "/assets/tiles/terrain.png",
+      "width": 256,
+      "height": 32,
+      "tileSize": 32,
+      "variants": 8
+    },
+    "perimeter": {
+      "url": "/assets/tiles/perimeter.png",
+      "width": 256,
+      "height": 32,
+      "tileSize": 32,
+      "variants": 8
+    }
+  },
+  "portraits": {
+    "alpha": {
+      "url": "/assets/portraits/alpha.png",
+      "width": 64,
+      "height": 64,
+      "accent": "#66d2c4",
+      "name": "Alpha"
+    },
+    "beta": {
+      "url": "/assets/portraits/beta.png",
+      "width": 64,
+      "height": 64,
+      "accent": "#e6a952",
+      "name": "Beta"
+    },
+    "gamma": {
+      "url": "/assets/portraits/gamma.png",
+      "width": 64,
+      "height": 64,
+      "accent": "#c29be6",
+      "name": "Gamma"
+    },
+    "delta": {
+      "url": "/assets/portraits/delta.png",
+      "width": 64,
+      "height": 64,
+      "accent": "#a6cf6b",
+      "name": "Delta"
+    }
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "id": "exp-confirm-r5-coop",
+  "name": "Confirmatorio R5 · Con cooperación",
+  "run_kind": "confirmatorio",
+  "createdAt": "2026-12-26T14:02:32Z",
+  "updatedAt": "2026-12-26T14:06:30Z",
+  "status": "completed",
+  "world_revision": "v2",
+  "bestWaves": 10,
+  "winRate": 0.1667,
+  "generationsCompleted": 100,
+  "generationsPlanned": 100,
+  "bestHistoricalGen": 57,
+  "resumable": false,
+  "source_sha256": {
+    "world/v2.py": "83c88cf1af4c88d318ebc16fca66d82bf78ffacb47db16a982d504e85f6fb130",
+    "learning/v2_campaign.py": "4dbeca37050d9d9bf590d7f6460d66e518772288ff0170d81ef5202d3a6fefb8",
+    "learning/v2_compare.py": "89a2d94f1a30dbc5432026c6a6db97c9568c801a02a4f071b51b7117d0ee6c00",
+    "learning/v2_policy.py": "3e3cfb6fc6f044711ea0c36c70b64db8aa26ec33a56a483705fee8a8d2639d8d",
+    "learning/v2_presets.py": "f54fa057d9c70bce4cc73d2742c11463bb77c5783d1bb135d65ad4931284fff1",
+    "learning/v2_trainer.py": "eeb0dd476402123e5003aa67dc7489033a54fcbeb8ac7a4ea51e5249fd3f6bb5"
+  }
+}

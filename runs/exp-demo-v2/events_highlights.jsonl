@@ -1,0 +1,5 @@
+{"kind": "record", "generation": 0, "message": "Nuevo récord en validación: 7 oleadas completadas (media 6.33).", "episodeId": "gen-0000", "timestamp": "2026-12-26T13:24:54Z", "wavesBest": 7, "wavesMean": 6.3333}
+{"kind": "first_coop", "generation": 0, "message": "Primera transferencia efectiva de alimento en validación (12 entregas, 4 ante necesidad).", "episodeId": "gen-0000", "timestamp": "2026-12-26T13:24:54Z", "effective": 12, "needful": 4}
+{"kind": "record", "generation": 1, "message": "Nuevo récord en validación: 8 oleadas completadas (media 6.33).", "episodeId": "gen-0001", "timestamp": "2026-12-26T13:24:55Z", "wavesBest": 8, "wavesMean": 6.3333}
+{"kind": "record", "generation": 2, "message": "Nuevo récord en validación: 9 oleadas completadas (media 7.17).", "episodeId": "gen-0002", "timestamp": "2026-12-26T13:24:56Z", "wavesBest": 9, "wavesMean": 7.1667}
+{"kind": "record", "generation": 13, "message": "Nuevo récord en validación: 10 oleadas completadas (media 8.33).", "episodeId": "gen-0013", "timestamp": "2026-12-26T13:25:09Z", "wavesBest": 10, "wavesMean": 8.3333}

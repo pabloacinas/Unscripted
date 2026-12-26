@@ -1,0 +1,109 @@
+{
+  "generation": 0,
+  "generations_planned": 15,
+  "g0_diversity_l2": null,
+  "steps_cumulative": 0,
+  "cpu_seconds_cumulative": 0.0,
+  "wall_seconds_cumulative": 0.0,
+  "best_waves_ever": 0,
+  "victories_ever": 0,
+  "record_waves": -1,
+  "first_coop_recorded": false,
+  "first_victory_recorded": false,
+  "stopped_highlight_recorded": false,
+  "best_historical_gen": null,
+  "best_historical_key": null,
+  "random_baseline": {
+    "wavesMean": 6.3333,
+    "winRate": 0.0,
+    "survivorsMean": 0.0,
+    "durationMean": 212.17,
+    "fitnessMean": 0.5461,
+    "invalidRate": 0.3475
+  },
+  "lineage": [
+    {
+      "slot": 0,
+      "origin": "init_g0",
+      "parents": []
+    },
+    {
+      "slot": 1,
+      "origin": "init_g0",
+      "parents": []
+    },
+    {
+      "slot": 2,
+      "origin": "init_g0",
+      "parents": []
+    },
+    {
+      "slot": 3,
+      "origin": "init_g0",
+      "parents": []
+    },
+    {
+      "slot": 4,
+      "origin": "init_g0",
+      "parents": []
+    },
+    {
+      "slot": 5,
+      "origin": "init_g0",
+      "parents": []
+    },
+    {
+      "slot": 6,
+      "origin": "init_g0",
+      "parents": []
+    },
+    {
+      "slot": 7,
+      "origin": "init_g0",
+      "parents": []
+    },
+    {
+      "slot": 8,
+      "origin": "init_g0",
+      "parents": []
+    },
+    {
+      "slot": 9,
+      "origin": "init_g0",
+      "parents": []
+    },
+    {
+      "slot": 10,
+      "origin": "init_g0",
+      "parents": []
+    },
+    {
+      "slot": 11,
+      "origin": "init_g0",
+      "parents": []
+    },
+    {
+      "slot": 12,
+      "origin": "init_g0",
+      "parents": []
+    },
+    {
+      "slot": 13,
+      "origin": "init_g0",
+      "parents": []
+    },
+    {
+      "slot": 14,
+      "origin": "init_g0",
+      "parents": []
+    },
+    {
+      "slot": 15,
+      "origin": "init_g0",
+      "parents": []
+    }
+  ],
+  "trainer_state": "ready",
+  "stop_reason": null,
+  "saved_at": "2026-12-26T13:24:52Z"
+}

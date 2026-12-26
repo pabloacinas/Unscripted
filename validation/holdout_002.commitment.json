@@ -1,0 +1,34 @@
+{
+  "schema_version": 2,
+  "world_revision": "v2",
+  "created_utc": "2026-12-26T00:22:30.017632Z",
+  "holdout_file": "validation/holdout_002_cases.json",
+  "holdout_sha256": "b05b52caf4d9f35526e0c1df18dc345698d2cb5be83799340a3aa83b924399c0",
+  "total_cases": 40,
+  "waves_target": 10,
+  "max_steps": 300,
+  "counts": {
+    "by_group": {
+      "known_base_normal": 16,
+      "gen_sparse_normal": 8,
+      "gen_rush_normal": 8,
+      "gen_base_hard": 8
+    },
+    "by_scenario_difficulty": {
+      "base/normal": 16,
+      "sparse/normal": 8,
+      "rush/normal": 8,
+      "base/hard": 8
+    }
+  },
+  "draw": "secrets.randbits(32), without replacement; excludes 0..99 and all piloto-001 seeds",
+  "disjoint_check": {
+    "excluded_technical_range": "0..99",
+    "excluded_piloto_001_configs_scanned": 4,
+    "excluded_unique_seeds_count": 122,
+    "overlap_with_forbidden": 0,
+    "unique_holdout_seeds": 40
+  },
+  "piloto_001_freeze_sha256": "eb04f05991d3cec095096439c240ef8b03f9358bd19f494603d3eadd8862d4af",
+  "custody_note": "No seeds are published in this commitment. Holdout cases must remain unopened during Phases 3 and 4."
+}

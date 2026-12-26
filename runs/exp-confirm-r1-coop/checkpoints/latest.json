@@ -1,0 +1,7 @@
+{
+  "generation": 100,
+  "checkpoint_dir": "checkpoints/gen-0100",
+  "population_sha256": "b9987e715ad4bc9a1bd701b05133f4d6b3803bbf3d23aa051626bb654fee1901",
+  "state_sha256": "e9bd01d2d03a070aa80c713dca99cb89e4feca0df6fb64b85b975bcd8826f2d5",
+  "updatedAt": "2026-12-26T13:33:45Z"
+}

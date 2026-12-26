@@ -1,0 +1,128 @@
+{
+  "format_version": 2,
+  "world_revision": "v2",
+  "agent_names": [
+    "Alpha",
+    "Beta",
+    "Gamma",
+    "Delta"
+  ],
+  "obs_names": [
+    "hp",
+    "energy",
+    "hunger",
+    "food",
+    "attack_phase",
+    "wave",
+    "phase_remaining",
+    "blocked_n",
+    "blocked_e",
+    "blocked_s",
+    "blocked_w",
+    "food_present",
+    "food_dx",
+    "food_dy",
+    "food_can_gather",
+    "food_dist",
+    "enemy0_present",
+    "enemy0_dx",
+    "enemy0_dy",
+    "enemy0_hp",
+    "enemy0_can_melee",
+    "enemy0_dist",
+    "enemy1_present",
+    "enemy1_dx",
+    "enemy1_dy",
+    "enemy1_hp",
+    "enemies_nearby_r3",
+    "ally0_present",
+    "ally0_dx",
+    "ally0_dy",
+    "ally0_hp",
+    "ally0_hunger",
+    "ally0_food",
+    "ally0_can_give",
+    "ally1_present",
+    "ally1_dx",
+    "ally1_dy",
+    "ally1_hp",
+    "ally1_hunger",
+    "ally1_food",
+    "ally1_can_give",
+    "ally2_present",
+    "ally2_dx",
+    "ally2_dy",
+    "ally2_hp",
+    "ally2_hunger",
+    "ally2_food",
+    "ally2_can_give",
+    "can_eat",
+    "can_rest",
+    "last_action_failed",
+    "last_move_dx",
+    "last_move_dy"
+  ],
+  "action_names": [
+    "wait",
+    "move_n",
+    "move_e",
+    "move_s",
+    "move_w",
+    "gather_food",
+    "eat",
+    "rest",
+    "melee",
+    "give_food"
+  ],
+  "architecture": "mlp_v2",
+  "hidden_sizes": [
+    32,
+    16
+  ],
+  "hidden_activation": "tanh",
+  "output_activation": "linear",
+  "output_kind": "logits",
+  "selection_rule": "boltzmann_seeded",
+  "temperature": 0.3,
+  "action_masking": false,
+  "parameter_shapes": {
+    "W1": [
+      4,
+      53,
+      32
+    ],
+    "b1": [
+      4,
+      32
+    ],
+    "W2": [
+      4,
+      32,
+      16
+    ],
+    "b2": [
+      4,
+      16
+    ],
+    "W3": [
+      4,
+      16,
+      10
+    ],
+    "b3": [
+      4,
+      10
+    ]
+  },
+  "experiment_id": "exp-confirm-r3-coop",
+  "generation": 0,
+  "candidate_index": 35,
+  "cooperation_trained": true,
+  "scenario_id": "base",
+  "difficulty": "normal",
+  "waves_target": 10,
+  "val_waves_mean": 5.75,
+  "val_wins": 0,
+  "val_fitness_mean": 0.500988,
+  "params_sha256": "4ca5b2f286cdedd4e1e27af0fe36555f3c7689270b3cc49ed83e603927bc3d29"
+}

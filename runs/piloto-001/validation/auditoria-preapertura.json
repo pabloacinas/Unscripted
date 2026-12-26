@@ -1,0 +1,226 @@
+{
+  "freeze_sha256": "eb04f05991d3cec095096439c240ef8b03f9358bd19f494603d3eadd8862d4af",
+  "holdout_commitment_sha256": "6ec0457f856ba570a351549946e1f8ff8a225dbfe03d379cae894183b9c250bc",
+  "frozen_files": 79,
+  "replayed_training": 256,
+  "replayed_validation": 64,
+  "checked_exports": 16,
+  "runs": [
+    {
+      "replica": 1,
+      "arm": "enabled",
+      "generation_0": {
+        "path": "replica-01/enabled/learning/generation-0000/model",
+        "generation": 0,
+        "candidate": 1,
+        "weights_sha256": "987e3dcbf4021085550b5cdae9094eb10f1163b7e90c4d4dcfc5ed00456993e3",
+        "manifest_sha256": "d2a17aa9db5c1c18ceed170239c97baebce4ee91bdf481576b14bbe86af8e62d"
+      },
+      "selected": {
+        "path": "replica-01/enabled/learning/generation-0000/model",
+        "generation": 0,
+        "candidate": 1,
+        "weights_sha256": "987e3dcbf4021085550b5cdae9094eb10f1163b7e90c4d4dcfc5ed00456993e3",
+        "manifest_sha256": "d2a17aa9db5c1c18ceed170239c97baebce4ee91bdf481576b14bbe86af8e62d"
+      },
+      "steps": 13899,
+      "cpu_seconds": 3.703125,
+      "wall_seconds": 3.875,
+      "validation_rank": [
+        [
+          0,
+          0.4625,
+          0
+        ],
+        [
+          0,
+          0.4625,
+          -1
+        ],
+        [
+          0,
+          0.4625,
+          -2
+        ],
+        [
+          0,
+          0.4625,
+          -3
+        ]
+      ],
+      "initial_fingerprints": [
+        "32db5323fc1b328d859945be591471e1c998d8a882db2868dfea3fce17e7ac6c",
+        "2b06080736ffa15e398309e70ded68b19d6a7f9716668cd56af3188128d83ff1",
+        "004ff0de851d682415902b8d91b6d76ba520bccc5fbea6281af1e8b8c2ed038e",
+        "dfc44ab53fa25e1cfd281d815e8b4866b19a7a634b359158e8c11281e0af2b67",
+        "f08b9b1738adcfb90d02158c0795c95dc54caecd5589ea98ce30f5da66a524af",
+        "df4c21b122a663ea18b8053f74432e6d355f761e2bb98156e4583b4557d8729a",
+        "8f30b72cb43cfd3570529016a269126be4bab6220f5972cae11b62cec7bf0b93",
+        "2f76247cd2fb42b4134d39f4c9ce17ae0274d142492365b145dd0151097e0f00"
+      ],
+      "frames_checked": 784
+    },
+    {
+      "replica": 1,
+      "arm": "disabled",
+      "generation_0": {
+        "path": "replica-01/disabled/learning/generation-0000/model",
+        "generation": 0,
+        "candidate": 1,
+        "weights_sha256": "987e3dcbf4021085550b5cdae9094eb10f1163b7e90c4d4dcfc5ed00456993e3",
+        "manifest_sha256": "d2a17aa9db5c1c18ceed170239c97baebce4ee91bdf481576b14bbe86af8e62d"
+      },
+      "selected": {
+        "path": "replica-01/disabled/learning/generation-0000/model",
+        "generation": 0,
+        "candidate": 1,
+        "weights_sha256": "987e3dcbf4021085550b5cdae9094eb10f1163b7e90c4d4dcfc5ed00456993e3",
+        "manifest_sha256": "d2a17aa9db5c1c18ceed170239c97baebce4ee91bdf481576b14bbe86af8e62d"
+      },
+      "steps": 13580,
+      "cpu_seconds": 3.953125,
+      "wall_seconds": 4.047000000020489,
+      "validation_rank": [
+        [
+          0,
+          0.45299999999999996,
+          0
+        ],
+        [
+          0,
+          0.45299999999999996,
+          -1
+        ],
+        [
+          0,
+          0.45299999999999996,
+          -2
+        ],
+        [
+          0,
+          0.45299999999999996,
+          -3
+        ]
+      ],
+      "initial_fingerprints": [
+        "32db5323fc1b328d859945be591471e1c998d8a882db2868dfea3fce17e7ac6c",
+        "2b06080736ffa15e398309e70ded68b19d6a7f9716668cd56af3188128d83ff1",
+        "004ff0de851d682415902b8d91b6d76ba520bccc5fbea6281af1e8b8c2ed038e",
+        "dfc44ab53fa25e1cfd281d815e8b4866b19a7a634b359158e8c11281e0af2b67",
+        "f08b9b1738adcfb90d02158c0795c95dc54caecd5589ea98ce30f5da66a524af",
+        "df4c21b122a663ea18b8053f74432e6d355f761e2bb98156e4583b4557d8729a",
+        "8f30b72cb43cfd3570529016a269126be4bab6220f5972cae11b62cec7bf0b93",
+        "2f76247cd2fb42b4134d39f4c9ce17ae0274d142492365b145dd0151097e0f00"
+      ],
+      "frames_checked": 708
+    },
+    {
+      "replica": 2,
+      "arm": "enabled",
+      "generation_0": {
+        "path": "replica-02/enabled/learning/generation-0000/model",
+        "generation": 0,
+        "candidate": 6,
+        "weights_sha256": "d78489b1bd157a3d12b509eeebc0b2b0d5b371a2ea119b1fffedda7212a16d95",
+        "manifest_sha256": "7c2ef946ec7ef481e9cf4a2cbea1c7ed33fe0ce428dbfb29deeb11a3291cd305"
+      },
+      "selected": {
+        "path": "replica-02/enabled/learning/generation-0001/model",
+        "generation": 1,
+        "candidate": 2,
+        "weights_sha256": "7741c226b96f96d227be3ecc4130f610c0e5414a27e21c0836c6e14220113a01",
+        "manifest_sha256": "5e9aa37e1d972cbe6595e41a7872c7db52d3b2bee1e8ea2dc88d5795350893ee"
+      },
+      "steps": 13283,
+      "cpu_seconds": 3.9375,
+      "wall_seconds": 4.0,
+      "validation_rank": [
+        [
+          0,
+          0.43375,
+          0
+        ],
+        [
+          0,
+          0.438,
+          -1
+        ],
+        [
+          0,
+          0.438,
+          -2
+        ],
+        [
+          0,
+          0.42874999999999996,
+          -3
+        ]
+      ],
+      "initial_fingerprints": [
+        "45af9aeafc6705d1bf53f348768fe8fed15cd79b7d501b5804f1b9cdf2baa7d2",
+        "9dcf2d610c60a1d5573e3ae9eb3e5aa2027cebf285d8d7149a708252a817a459",
+        "f965845aa6a962a732cbdda18f3822e6b389e25e1dc466e5699c23592b9f8b39",
+        "0fdbade680320fe65cd84ba0aced90a4ef25a79873b9b3cd9e210424724cec7c",
+        "cf74b6a2763592e9802485264b53f26b99beefe4417de840b04d31a7d40162fc",
+        "ec1b8f347da65ea27a84bd1741448758a61531a38e63bc0b90ac929a0c3cdf15",
+        "0f87c7a4eb41bf0247aae6e6db6744123c9eb46684faf0952c3d4253713d3325",
+        "490d95eaf05ca8f3023e019b3d829880144f77d814eab6b61fde14ca0171c21d"
+      ],
+      "frames_checked": 694
+    },
+    {
+      "replica": 2,
+      "arm": "disabled",
+      "generation_0": {
+        "path": "replica-02/disabled/learning/generation-0000/model",
+        "generation": 0,
+        "candidate": 5,
+        "weights_sha256": "17607e1e9d36764b35765e2cae057bb30084c75a278badc71d4a9193d251545c",
+        "manifest_sha256": "98949e6e283c040deeedaa8490538f9f40cd5a1fb167ba9cfa20d2635f2bd12e"
+      },
+      "selected": {
+        "path": "replica-02/disabled/learning/generation-0000/model",
+        "generation": 0,
+        "candidate": 5,
+        "weights_sha256": "17607e1e9d36764b35765e2cae057bb30084c75a278badc71d4a9193d251545c",
+        "manifest_sha256": "98949e6e283c040deeedaa8490538f9f40cd5a1fb167ba9cfa20d2635f2bd12e"
+      },
+      "steps": 12539,
+      "cpu_seconds": 3.65625,
+      "wall_seconds": 3.7339999999967404,
+      "validation_rank": [
+        [
+          0,
+          0.4605,
+          0
+        ],
+        [
+          0,
+          0.43675,
+          -1
+        ],
+        [
+          0,
+          0.41125,
+          -2
+        ],
+        [
+          0,
+          0.4095,
+          -3
+        ]
+      ],
+      "initial_fingerprints": [
+        "45af9aeafc6705d1bf53f348768fe8fed15cd79b7d501b5804f1b9cdf2baa7d2",
+        "9dcf2d610c60a1d5573e3ae9eb3e5aa2027cebf285d8d7149a708252a817a459",
+        "f965845aa6a962a732cbdda18f3822e6b389e25e1dc466e5699c23592b9f8b39",
+        "0fdbade680320fe65cd84ba0aced90a4ef25a79873b9b3cd9e210424724cec7c",
+        "cf74b6a2763592e9802485264b53f26b99beefe4417de840b04d31a7d40162fc",
+        "ec1b8f347da65ea27a84bd1741448758a61531a38e63bc0b90ac929a0c3cdf15",
+        "0f87c7a4eb41bf0247aae6e6db6744123c9eb46684faf0952c3d4253713d3325",
+        "490d95eaf05ca8f3023e019b3d829880144f77d814eab6b61fde14ca0171c21d"
+      ],
+      "frames_checked": 635
+    }
+  ]
+}

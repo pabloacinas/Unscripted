@@ -1,0 +1,367 @@
+{
+  "schema_version": 2,
+  "world_revision": "v2",
+  "case_count": 40,
+  "cases": [
+    {
+      "case_id": "known_base_normal-00",
+      "group": "known_base_normal",
+      "scenario_id": "base",
+      "difficulty": "normal",
+      "waves_target": 10,
+      "max_steps": 300,
+      "seed": 1802348429
+    },
+    {
+      "case_id": "known_base_normal-01",
+      "group": "known_base_normal",
+      "scenario_id": "base",
+      "difficulty": "normal",
+      "waves_target": 10,
+      "max_steps": 300,
+      "seed": 257420364
+    },
+    {
+      "case_id": "known_base_normal-02",
+      "group": "known_base_normal",
+      "scenario_id": "base",
+      "difficulty": "normal",
+      "waves_target": 10,
+      "max_steps": 300,
+      "seed": 1191560222
+    },
+    {
+      "case_id": "known_base_normal-03",
+      "group": "known_base_normal",
+      "scenario_id": "base",
+      "difficulty": "normal",
+      "waves_target": 10,
+      "max_steps": 300,
+      "seed": 1939795543
+    },
+    {
+      "case_id": "known_base_normal-04",
+      "group": "known_base_normal",
+      "scenario_id": "base",
+      "difficulty": "normal",
+      "waves_target": 10,
+      "max_steps": 300,
+      "seed": 3391763487
+    },
+    {
+      "case_id": "known_base_normal-05",
+      "group": "known_base_normal",
+      "scenario_id": "base",
+      "difficulty": "normal",
+      "waves_target": 10,
+      "max_steps": 300,
+      "seed": 3096540299
+    },
+    {
+      "case_id": "known_base_normal-06",
+      "group": "known_base_normal",
+      "scenario_id": "base",
+      "difficulty": "normal",
+      "waves_target": 10,
+      "max_steps": 300,
+      "seed": 3037086580
+    },
+    {
+      "case_id": "known_base_normal-07",
+      "group": "known_base_normal",
+      "scenario_id": "base",
+      "difficulty": "normal",
+      "waves_target": 10,
+      "max_steps": 300,
+      "seed": 1858296661
+    },
+    {
+      "case_id": "known_base_normal-08",
+      "group": "known_base_normal",
+      "scenario_id": "base",
+      "difficulty": "normal",
+      "waves_target": 10,
+      "max_steps": 300,
+      "seed": 3532498385
+    },
+    {
+      "case_id": "known_base_normal-09",
+      "group": "known_base_normal",
+      "scenario_id": "base",
+      "difficulty": "normal",
+      "waves_target": 10,
+      "max_steps": 300,
+      "seed": 287085738
+    },
+    {
+      "case_id": "known_base_normal-10",
+      "group": "known_base_normal",
+      "scenario_id": "base",
+      "difficulty": "normal",
+      "waves_target": 10,
+      "max_steps": 300,
+      "seed": 130104504
+    },
+    {
+      "case_id": "known_base_normal-11",
+      "group": "known_base_normal",
+      "scenario_id": "base",
+      "difficulty": "normal",
+      "waves_target": 10,
+      "max_steps": 300,
+      "seed": 900223179
+    },
+    {
+      "case_id": "known_base_normal-12",
+      "group": "known_base_normal",
+      "scenario_id": "base",
+      "difficulty": "normal",
+      "waves_target": 10,
+      "max_steps": 300,
+      "seed": 2199385924
+    },
+    {
+      "case_id": "known_base_normal-13",
+      "group": "known_base_normal",
+      "scenario_id": "base",
+      "difficulty": "normal",
+      "waves_target": 10,
+      "max_steps": 300,
+      "seed": 3808601684
+    },
+    {
+      "case_id": "known_base_normal-14",
+      "group": "known_base_normal",
+      "scenario_id": "base",
+      "difficulty": "normal",
+      "waves_target": 10,
+      "max_steps": 300,
+      "seed": 1816477672
+    },
+    {
+      "case_id": "known_base_normal-15",
+      "group": "known_base_normal",
+      "scenario_id": "base",
+      "difficulty": "normal",
+      "waves_target": 10,
+      "max_steps": 300,
+      "seed": 1798606197
+    },
+    {
+      "case_id": "gen_sparse_normal-00",
+      "group": "gen_sparse_normal",
+      "scenario_id": "sparse",
+      "difficulty": "normal",
+      "waves_target": 10,
+      "max_steps": 300,
+      "seed": 2975841391
+    },
+    {
+      "case_id": "gen_sparse_normal-01",
+      "group": "gen_sparse_normal",
+      "scenario_id": "sparse",
+      "difficulty": "normal",
+      "waves_target": 10,
+      "max_steps": 300,
+      "seed": 1760893588
+    },
+    {
+      "case_id": "gen_sparse_normal-02",
+      "group": "gen_sparse_normal",
+      "scenario_id": "sparse",
+      "difficulty": "normal",
+      "waves_target": 10,
+      "max_steps": 300,
+      "seed": 1127798260
+    },
+    {
+      "case_id": "gen_sparse_normal-03",
+      "group": "gen_sparse_normal",
+      "scenario_id": "sparse",
+      "difficulty": "normal",
+      "waves_target": 10,
+      "max_steps": 300,
+      "seed": 1762785893
+    },
+    {
+      "case_id": "gen_sparse_normal-04",
+      "group": "gen_sparse_normal",
+      "scenario_id": "sparse",
+      "difficulty": "normal",
+      "waves_target": 10,
+      "max_steps": 300,
+      "seed": 1194578156
+    },
+    {
+      "case_id": "gen_sparse_normal-05",
+      "group": "gen_sparse_normal",
+      "scenario_id": "sparse",
+      "difficulty": "normal",
+      "waves_target": 10,
+      "max_steps": 300,
+      "seed": 2260452146
+    },
+    {
+      "case_id": "gen_sparse_normal-06",
+      "group": "gen_sparse_normal",
+      "scenario_id": "sparse",
+      "difficulty": "normal",
+      "waves_target": 10,
+      "max_steps": 300,
+      "seed": 4245589851
+    },
+    {
+      "case_id": "gen_sparse_normal-07",
+      "group": "gen_sparse_normal",
+      "scenario_id": "sparse",
+      "difficulty": "normal",
+      "waves_target": 10,
+      "max_steps": 300,
+      "seed": 145635335
+    },
+    {
+      "case_id": "gen_rush_normal-00",
+      "group": "gen_rush_normal",
+      "scenario_id": "rush",
+      "difficulty": "normal",
+      "waves_target": 10,
+      "max_steps": 300,
+      "seed": 2088409863
+    },
+    {
+      "case_id": "gen_rush_normal-01",
+      "group": "gen_rush_normal",
+      "scenario_id": "rush",
+      "difficulty": "normal",
+      "waves_target": 10,
+      "max_steps": 300,
+      "seed": 3047311915
+    },
+    {
+      "case_id": "gen_rush_normal-02",
+      "group": "gen_rush_normal",
+      "scenario_id": "rush",
+      "difficulty": "normal",
+      "waves_target": 10,
+      "max_steps": 300,
+      "seed": 4228126530
+    },
+    {
+      "case_id": "gen_rush_normal-03",
+      "group": "gen_rush_normal",
+      "scenario_id": "rush",
+      "difficulty": "normal",
+      "waves_target": 10,
+      "max_steps": 300,
+      "seed": 1031557915
+    },
+    {
+      "case_id": "gen_rush_normal-04",
+      "group": "gen_rush_normal",
+      "scenario_id": "rush",
+      "difficulty": "normal",
+      "waves_target": 10,
+      "max_steps": 300,
+      "seed": 2687816058
+    },
+    {
+      "case_id": "gen_rush_normal-05",
+      "group": "gen_rush_normal",
+      "scenario_id": "rush",
+      "difficulty": "normal",
+      "waves_target": 10,
+      "max_steps": 300,
+      "seed": 1294232835
+    },
+    {
+      "case_id": "gen_rush_normal-06",
+      "group": "gen_rush_normal",
+      "scenario_id": "rush",
+      "difficulty": "normal",
+      "waves_target": 10,
+      "max_steps": 300,
+      "seed": 2611929163
+    },
+    {
+      "case_id": "gen_rush_normal-07",
+      "group": "gen_rush_normal",
+      "scenario_id": "rush",
+      "difficulty": "normal",
+      "waves_target": 10,
+      "max_steps": 300,
+      "seed": 2823814462
+    },
+    {
+      "case_id": "gen_base_hard-00",
+      "group": "gen_base_hard",
+      "scenario_id": "base",
+      "difficulty": "hard",
+      "waves_target": 10,
+      "max_steps": 300,
+      "seed": 1177531835
+    },
+    {
+      "case_id": "gen_base_hard-01",
+      "group": "gen_base_hard",
+      "scenario_id": "base",
+      "difficulty": "hard",
+      "waves_target": 10,
+      "max_steps": 300,
+      "seed": 3433648022
+    },
+    {
+      "case_id": "gen_base_hard-02",
+      "group": "gen_base_hard",
+      "scenario_id": "base",
+      "difficulty": "hard",
+      "waves_target": 10,
+      "max_steps": 300,
+      "seed": 542941182
+    },
+    {
+      "case_id": "gen_base_hard-03",
+      "group": "gen_base_hard",
+      "scenario_id": "base",
+      "difficulty": "hard",
+      "waves_target": 10,
+      "max_steps": 300,
+      "seed": 1814310118
+    },
+    {
+      "case_id": "gen_base_hard-04",
+      "group": "gen_base_hard",
+      "scenario_id": "base",
+      "difficulty": "hard",
+      "waves_target": 10,
+      "max_steps": 300,
+      "seed": 3543429261
+    },
+    {
+      "case_id": "gen_base_hard-05",
+      "group": "gen_base_hard",
+      "scenario_id": "base",
+      "difficulty": "hard",
+      "waves_target": 10,
+      "max_steps": 300,
+      "seed": 915812097
+    },
+    {
+      "case_id": "gen_base_hard-06",
+      "group": "gen_base_hard",
+      "scenario_id": "base",
+      "difficulty": "hard",
+      "waves_target": 10,
+      "max_steps": 300,
+      "seed": 3739111973
+    },
+    {
+      "case_id": "gen_base_hard-07",
+      "group": "gen_base_hard",
+      "scenario_id": "base",
+      "difficulty": "hard",
+      "waves_target": 10,
+      "max_steps": 300,
+      "seed": 2978535698
+    }
+  ]
+}

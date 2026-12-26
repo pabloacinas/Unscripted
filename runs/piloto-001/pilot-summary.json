@@ -1,0 +1,63 @@
+{
+  "schema_version": 1,
+  "public_manifest_sha256": "0c8ff920f59996b5c186c13adf21cebd2df85bcbbb41806ba50865f48c72dbbd",
+  "status": "completed",
+  "runs": [
+    {
+      "replica": 1,
+      "arm": "enabled",
+      "evolution_seed": 2182153920,
+      "directory": "replica-01/enabled/learning",
+      "status": "completed",
+      "stop_reason": "generation_limit",
+      "generations_completed": 4,
+      "steps": 13899,
+      "cpu_seconds": 3.703125,
+      "wall_seconds": 3.875,
+      "selected_generation": 0,
+      "selected_model_path": "generation-0000/model"
+    },
+    {
+      "replica": 1,
+      "arm": "disabled",
+      "evolution_seed": 2182153920,
+      "directory": "replica-01/disabled/learning",
+      "status": "completed",
+      "stop_reason": "generation_limit",
+      "generations_completed": 4,
+      "steps": 13580,
+      "cpu_seconds": 3.953125,
+      "wall_seconds": 4.047000000020489,
+      "selected_generation": 0,
+      "selected_model_path": "generation-0000/model"
+    },
+    {
+      "replica": 2,
+      "arm": "enabled",
+      "evolution_seed": 804041131,
+      "directory": "replica-02/enabled/learning",
+      "status": "completed",
+      "stop_reason": "generation_limit",
+      "generations_completed": 4,
+      "steps": 13283,
+      "cpu_seconds": 3.9375,
+      "wall_seconds": 4.0,
+      "selected_generation": 1,
+      "selected_model_path": "generation-0001/model"
+    },
+    {
+      "replica": 2,
+      "arm": "disabled",
+      "evolution_seed": 804041131,
+      "directory": "replica-02/disabled/learning",
+      "status": "completed",
+      "stop_reason": "generation_limit",
+      "generations_completed": 4,
+      "steps": 12539,
+      "cpu_seconds": 3.65625,
+      "wall_seconds": 3.7339999999967404,
+      "selected_generation": 0,
+      "selected_model_path": "generation-0000/model"
+    }
+  ]
+}

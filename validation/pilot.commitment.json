@@ -1,0 +1,19 @@
+{
+  "counts": {
+    "generalization": {
+      "rush": 2,
+      "sparse": 2
+    },
+    "known": {
+      "base": 4
+    }
+  },
+  "draw": "secrets.randbits(32), without replacement; excludes 0..99",
+  "sha256": {
+    "PILOTO.md": "3cdbe093c1c1921a7fd5f85c8d7b52454bca33c19326dc6aed284ea24bbeb66c",
+    "holdout": "6ec0457f856ba570a351549946e1f8ff8a225dbfe03d379cae894183b9c250bc",
+    "pilot.json": "0c8ff920f59996b5c186c13adf21cebd2df85bcbbb41806ba50865f48c72dbbd",
+    "pilot_analysis.py": "afe0ab3742c2aee31f48a340b0de6caa08ad784ab2c09c8200db7e8b7760ef5d"
+  },
+  "version": 1
+}

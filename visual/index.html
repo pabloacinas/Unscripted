@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="dark">
+  <meta name="theme-color" content="#0d1110">
+  <title>Unscripted · Supervivencia emergente</title>
+  <link rel="stylesheet" href="/styles/tokens.css">
+  <link rel="stylesheet" href="/styles/base.css">
+  <link rel="stylesheet" href="/styles/menu.css">
+  <link rel="stylesheet" href="/styles/simulation.css">
+  <link rel="stylesheet" href="/styles/lab.css">
+  <script type="module" src="/js/main.mjs"></script>
+</head>
+<body>
+  <div id="app" class="app-shell">
+    <!-- 1. MENÚ PRINCIPAL -->
+    <section id="screen-menu" class="screen screen-menu" aria-label="Menú principal"></section>
+
+    <!-- 2. NUEVO EXPERIMENTO -->
+    <section id="screen-new" class="screen screen-page" aria-label="Nuevo experimento" hidden></section>
+
+    <!-- 3. SIMULACIÓN EN DIRECTO (pantalla principal 75-80% mundo) -->
+    <section id="screen-sim" class="screen screen-sim" aria-label="Simulación en directo" hidden></section>
+
+    <!-- 4. LABORATORIO CIENTÍFICO -->
+    <section id="screen-lab" class="screen screen-page" aria-label="Laboratorio científico" hidden></section>
+
+    <!-- 5. SIMULACIONES ANTERIORES -->
+    <section id="screen-history" class="screen screen-page" aria-label="Simulaciones anteriores" hidden></section>
+
+    <!-- 6. INFORMES -->
+    <section id="screen-reports" class="screen screen-page" aria-label="Informes" hidden></section>
+
+    <!-- 7. CONFIGURACIÓN -->
+    <section id="screen-settings" class="screen screen-page" aria-label="Configuración" hidden></section>
+  </div>
+
+  <dialog id="confirm-dialog" class="modal" aria-labelledby="confirm-title">
+    <h2 id="confirm-title">Confirmar acción</h2>
+    <p id="confirm-message"></p>
+    <div class="modal-actions">
+      <button id="confirm-cancel" type="button" class="btn">Cancelar</button>
+      <button id="confirm-ok" type="button" class="btn btn-danger">Confirmar</button>
+    </div>
+  </dialog>
+
+  <div id="toast-region" class="toast-region" aria-live="polite" aria-atomic="true"></div>
+</body>
+</html>

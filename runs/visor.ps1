@@ -1,0 +1,1 @@
+﻿& { & 'C:\Users\Usuario\AppData\Local\Programs\Python\Python311\python.exe' -B 'C:\Users\Usuario\OpenBot\Shared\Unscripted\serve.py' } *> 'C:\Users\Usuario\OpenBot\Shared\Unscripted\runs\visor.log'
